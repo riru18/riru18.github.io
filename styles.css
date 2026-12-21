@@ -480,14 +480,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .arch-box {
   padding: 16px; border-radius: var(--radius-sm);
   background: var(--bg-elevated); border: 1px solid var(--border);
-  display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  display: flex; flex-direction: column; justify-content: flex-start; gap: 14px;
 }
 .arch-title {
   font-family: var(--font-mono); font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
 }
-.arch-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.86rem; }
-.arch-list li { display: flex; gap: 8px; align-items: flex-start; color: var(--text-secondary); }
-.arch-list li::before { content: "→"; color: var(--accent-bright); font-family: var(--font-mono); flex: none; }
+.arch-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.88rem; }
+.arch-list li { position: relative; padding-left: 20px; color: var(--text-secondary); }
+.arch-list li::before { content: "→"; position: absolute; left: 0; top: 0; color: var(--accent-bright); font-family: var(--font-mono); }
 
 .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag {
@@ -540,7 +540,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 
 /* ── Skills & Languages Matrix ─────────────────────────────────────────── */
 .skills-grid {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
 }
 @media (max-width: 900px) { .skills-grid { grid-template-columns: 1fr; } }
 

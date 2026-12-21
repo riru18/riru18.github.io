@@ -2,7 +2,7 @@
  * ricardoruiz.tech — Interactive controls:
  *   - Bilingual EN / ES live switcher (persisted in localStorage)
  *   - Dark / Light theme switcher (persisted in localStorage)
- *   - Recruiter Role-Fit Lens (Financial Data / Analytics Engineering / Applied AI)
+ *   - Recruiter Role-Fit Lens (AI Consulting / AI Agents / Financial Data / Analytics Engineering)
  *   - One-click Copy Email with accessible toast feedback
  *   - Curated secondary GitHub repos (filtered to exclude scratch/coursework clutter)
  *   - Subtle scroll-reveal and active section nav highlighting
@@ -41,6 +41,28 @@
 
   // Role-fit recruiter lens content (EN + ES).
   const LENSES = {
+    fde: {
+      en: {
+        title: "Forward-Deployed AI Consulting",
+        body: "I sit inside the business problem: I map how the work really gets done, treat \u201cwe need an agent\u201d as a hypothesis, pick the right intervention (process change, software, automation, LLM or agent), write the spec, and ship a working result for approval. At Alza Sales I turn non-technical founders' reviews into written decisions and deliver them in 24\u201348 hours; at a public hospital I ran the discovery for a cardiologist's report pipeline; at LSEG I took AI adoption from 10% to 90% in under a month.",
+      },
+      es: {
+        title: "Consultoría de IA aplicada",
+        body: "Me meto dentro del problema del negocio: mapeo cómo se hace realmente el trabajo, trato \u201cnecesitamos un agente\u201d como una hipótesis, elijo la intervención correcta (cambio de proceso, software, automatización, LLM o agente), escribo la especificación y entrego algo funcionando para aprobación. En Alza Sales convierto las revisiones de fundadores no técnicos en decisiones escritas y las entrego en 24\u201348 horas; en un hospital público hice el descubrimiento del flujo de informes de un cardiólogo; en LSEG llevé la adopción de IA del 10% al 90% en menos de un mes.",
+      },
+      tags: ["Process Discovery", "Spec & Context Engineering", "Human-in-the-Loop", "Success Metrics", "Stakeholder Decisions", "Claude"],
+    },
+    agents: {
+      en: {
+        title: "AI Agents & Multi-Model Orchestration",
+        body: "I run Claude Code as the orchestrator of a Kanban board of specialised agents (developers, code auditors, UX auditors), one written brief per task, isolated Git worktrees and release gates: 1,100+ commits across 46 sprints with 1,800+ automated tests. Work is routed across Claude, GPT, DeepSeek, Amazon and a local open-weight model by difficulty, cost and data sensitivity, with approval gates for secrets, migrations and brand-facing pages.",
+      },
+      es: {
+        title: "Agentes de IA y orquestación multimodelo",
+        body: "Dirijo con Claude Code un tablero Kanban de agentes especializados (desarrolladores, auditores de código, auditores de UX), con un brief escrito por tarea, worktrees de Git aislados y compuertas de publicación: más de 1.100 commits en 46 sprints con más de 1.800 pruebas automáticas. Reparto el trabajo entre Claude, GPT, DeepSeek, Amazon y un modelo abierto local según dificultad, costo y sensibilidad de los datos, con aprobación humana para secretos, migraciones y páginas de marca.",
+      },
+      tags: ["Claude Code", "Multi-Agent Systems", "Model Routing", "MCP", "RAG", "Local LLMs (llama.cpp)"],
+    },
     financial: {
       en: {
         title: "Financial & Index Data Specialist",
@@ -62,17 +84,6 @@
         body: "Transformo procesos lentos y manuales en automatización escalable: reduje tiempos de lote T-SQL en ~75% (~40 → ~10 min) con indexación, CTEs y tablas temporales, lideré a 6 analistas en EE. UU. y Costa Rica, y construyo pipelines completos en Python, Apps Script, PLX y Cloudflare Workers.",
       },
       tags: ["SQL Server", "CTEs & Indexing", "Python (Pandas/Polars)", "Power BI & DAX", "GitHub Actions", "Apps Script / PLX"],
-    },
-    ai: {
-      en: {
-        title: "Applied AI Adoption & Data Science",
-        body: "Spearheaded AI tooling integration across analysts at LSEG, raising adoption from 10% to 90% in under a month through POCs and training. Completed TEC's Data Science & Machine Learning program (6-model classification benchmarks) and deployed multilingual semantic matching (bge-m3) in production.",
-      },
-      es: {
-        title: "Adopción de IA Aplicada y Ciencia de Datos",
-        body: "Lideré la adopción de herramientas de IA en LSEG, elevando el uso del 10% al 90% en menos de un mes con pruebas de concepto y capacitación. Completé el programa de Ciencia de Datos y ML del TEC y desplegué matching semántico multilingüe (bge-m3) en producción.",
-      },
-      tags: ["Agentic-AI Workflows", "GitHub Copilot", "ML Classification", "Workers AI (bge-m3)", "Python", "Statistics"],
     },
   };
 
@@ -114,7 +125,7 @@
     return (navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en";
   })();
 
-  let currentLens = "financial";
+  let currentLens = "fde";
 
   function renderLens() {
     const data = LENSES[currentLens];
