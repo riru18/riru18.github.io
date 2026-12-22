@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Ricardo Ruiz</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    (function (root) {
+      var lang, theme;
+      try { lang = localStorage.getItem('rr.lang'); theme = localStorage.getItem('rr.theme'); } catch (e) {}
+      if (lang !== 'en' && lang !== 'es') lang = /^es/i.test(navigator.language || '') ? 'es' : 'en';
+      root.lang = lang;
+      if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+    })(document.documentElement);
+  </script>
+  <link rel="stylesheet" href="/styles.css?v=20261221">
+</head>
+<body>
+  <main class="wrap contact" style="border:0">
+    <p class="dash" aria-hidden="true"><i></i><b></b></p>
+    <h1 style="font-size:clamp(2.4rem,7vw,5rem);text-wrap:balance"><span lang="en">This page is not here</span><span lang="es">Esta página no está aquí</span></h1>
+    <p class="contact__text"><span lang="en">The address may have changed. Everything about my work is on the main page.</span><span lang="es">Puede que la dirección haya cambiado. Todo sobre mi trabajo está en la página principal.</span></p>
+    <p class="hero__actions"><a class="button" href="/"><span lang="en">Go to ricardoruiz.tech</span><span lang="es">Ir a ricardoruiz.tech</span></a></p>
+  </main>
+</body>
+</html>

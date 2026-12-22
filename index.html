@@ -1,44 +1,47 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ricardo Ruiz — AI Agents, Workflow Automation &amp; Data</title>
-  <meta name="description" content="Ricardo Ruiz — forward-deployed AI consultant and builder. Co-founder of Alza Sales, multi-agent AI delivery, privacy-first local LLMs, and 6+ years of enterprise data work at LSEG and Amazon." />
-  <link rel="canonical" href="https://ricardoruiz.tech/" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-  <!-- Open Graph / Social previews for recruiters & LinkedIn -->
-  <meta property="og:title" content="Ricardo Ruiz — AI Agents, Workflow Automation &amp; Data" />
-  <meta property="og:description" content="Finds the workflow worth automating and ships it with AI. 10% → 90% AI adoption at LSEG in &lt;30 days; a five-product platform built with multi-agent AI in under four weeks." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://ricardoruiz.tech/" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Ricardo Ruiz — AI Agents, Workflow Automation &amp; Data" />
-  <meta name="twitter:description" content="AI agents and multi-model orchestration, workflow automation, local LLMs, and enterprise data quality." />
-  <meta name="theme-color" content="#070a0f" />
-
-  <!-- Crisp geometric + monospace typography with fast swap fallback -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
-
-  <!-- Apply saved theme before first paint to prevent flash -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ricardo Ruiz | AI agents, workflow automation and data</title>
+  <meta name="description" content="Ricardo Ruiz finds the workflow worth automating and ships it with AI. Co-founder of Alza Sales, 6+ years of enterprise data work at LSEG and Amazon. Costa Rica.">
+  <meta name="author" content="Ricardo Ruiz">
+  <meta name="theme-color" content="#111113">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ricardoruiz.tech/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ricardo Ruiz | AI agents, workflow automation and data">
+  <meta property="og:description" content="Finds the workflow worth automating and ships it with AI. AI adoption from 10% to 90% at LSEG in under a month; five products in under four weeks at Alza Sales.">
+  <meta property="og:url" content="https://ricardoruiz.tech/">
+  <meta property="og:image" content="https://ricardoruiz.tech/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Language and theme are set before the first paint. ?lang=es or ?lang=en wins over what was saved. -->
   <script>
-    try {
-      const t = localStorage.getItem("rr.theme");
-      if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
-    } catch {}
+    (function (root) {
+      var asked = (/[?&]lang=(en|es)\b/.exec(location.search) || [])[1], lang, theme;
+      try { lang = localStorage.getItem('rr.lang'); theme = localStorage.getItem('rr.theme'); } catch (e) {}
+      if (lang !== 'en' && lang !== 'es') lang = /^es/i.test(navigator.language || '') ? 'es' : 'en';
+      root.lang = asked || lang;
+      if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+      root.classList.add('js');
+    })(document.documentElement);
   </script>
-
-  <!-- Structured data for search engines -->
+  <link rel="stylesheet" href="/styles.css?v=20261221">
+  <!-- If the script fails to load, the page shows as plain, complete text. -->
+  <script src="/app.js?v=20261221" defer onerror="document.documentElement.classList.remove('js')"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ricardo Ruiz",
-    "url": "https://ricardoruiz.tech",
+    "url": "https://ricardoruiz.tech/",
+    "image": "https://ricardoruiz.tech/og.png",
     "email": "mailto:ricardo@ricardoruiz.tech",
     "jobTitle": "Forward-Deployed AI Consultant and Builder",
     "worksFor": [
@@ -46,825 +49,388 @@
       { "@type": "Organization", "name": "Alza Sales", "url": "https://alzasales.com" }
     ],
     "knowsAbout": ["AI agents", "Multi-agent orchestration", "Workflow automation", "Claude", "Local LLMs", "RAG", "Data quality", "T-SQL"],
+    "knowsLanguage": ["es", "en", "pt"],
     "address": { "@type": "PostalAddress", "addressLocality": "Heredia", "addressCountry": "CR" },
-    "sameAs": [
-      "https://www.linkedin.com/in/ruiz-ricardo",
-      "https://github.com/riru18",
-      "https://alzasales.com",
-      "https://jobhuntos.app"
-    ]
+    "sameAs": ["https://www.linkedin.com/in/ruiz-ricardo", "https://github.com/riru18", "https://alzasales.com", "https://jobhuntos.app", "https://ruiztech.cr"]
   }
   </script>
 </head>
 <body>
-  <!-- Sticky Navigation -->
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href="#top" aria-label="Ricardo Ruiz home">
-        <span class="brand-mark" aria-hidden="true">RR</span>
-        <span>Ricardo Ruiz<span class="brand-dot">.</span></span>
-      </a>
+  <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="es">Saltar al contenido</span></a>
 
-      <nav class="nav-links" aria-label="Primary sections">
-        <a href="#impact" data-en="Focus" data-es="Enfoque">Focus</a>
-        <a href="#experience" data-en="Experience" data-es="Experiencia">Experience</a>
-        <a href="#projects" data-en="Projects" data-es="Proyectos">Projects</a>
-        <a href="#skills" data-en="Skills" data-es="Habilidades">Skills</a>
-        <a href="#education" data-en="Education" data-es="Educación">Education</a>
-        <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+  <header class="bar">
+    <div class="wrap bar__in">
+      <a class="brand" href="#top" data-label-en="Ricardo Ruiz, back to top" data-label-es="Ricardo Ruiz, volver al inicio"><svg class="brand__mark" viewBox="0 0 163.5 92.2" aria-hidden="true"><g class="rt-r"><path d="M0 .2h51.5a30.8 30.8 0 0 1 0 61.6h-35V92H0V46h51.5a15 15 0 0 0 0-30H0Z"/><path d="M40 57.8h19.8L84.2 92h-20Z"/></g><path class="rt-t" d="M75.1.2A38.8 38.8 0 0 1 87.28 16H115v76h17.5V16h31V.2Z"/></svg><span>Ricardo Ruiz</span></a>
+      <nav class="nav" id="nav" data-label-en="Sections" data-label-es="Secciones">
+        <a href="#career"><span lang="en">Career</span><span lang="es">Trayectoria</span></a>
+        <a href="#results"><span lang="en">Results</span><span lang="es">Resultados</span></a>
+        <a href="#experience"><span lang="en">Experience</span><span lang="es">Experiencia</span></a>
+        <a href="#work"><span lang="en">Work</span><span lang="es">Proyectos</span></a>
+        <a href="#skills"><span lang="en">Skills</span><span lang="es">Habilidades</span></a>
+        <a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
       </nav>
-
-      <div class="nav-controls">
-        <div class="pill-toggle" role="group" aria-label="Language">
-          <button type="button" data-lang-btn="en" class="on" aria-pressed="true">EN</button>
-          <button type="button" data-lang-btn="es" aria-pressed="false">ES</button>
+      <div class="tools">
+        <div class="lang" role="group" data-label-en="Language" data-label-es="Idioma">
+          <button type="button" data-set-lang="en" aria-label="English">EN</button><button type="button" data-set-lang="es" aria-label="Español">ES</button>
         </div>
-
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch theme">
-          <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
-          </svg>
-          <svg id="icon-moon" class="is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
+        <button type="button" class="theme" id="theme" data-label-en="Switch between dark and light" data-label-es="Cambiar entre oscuro y claro">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 3a7 7 0 0 1 0 14Z"/></svg>
         </button>
-
-        <a class="nav-cta" href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-en="Resume PDF" data-es="CV en PDF">Resume PDF</a>
+        <a class="button button--small" href="/resume.pdf" target="_blank" rel="noopener"><span lang="en">Resume</span><span lang="es">CV</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav"><span lang="en">Menu</span><span lang="es">Menú</span></button>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="status-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span data-en="Open to Forward-Deployed AI, AI Automation &amp; Data Roles" data-es="Abierto a roles de IA aplicada, automatización con IA y datos">Open to Forward-Deployed AI, AI Automation &amp; Data Roles</span>
-          </div>
-
-          <h1 data-en="I find the workflow worth automating — <span class='accent-text'>and ship it with AI.</span>" data-es="Encuentro el flujo que vale la pena automatizar <span class='accent-text'>y lo entrego con IA.</span>">
-            I find the workflow worth automating — <span class="accent-text">and ship it with AI.</span>
-          </h1>
-
-          <p class="hero-lead" data-en="I'm <strong>Ricardo Ruiz</strong>: an AI-native builder with 6+ years inside enterprise operations at <strong>LSEG</strong> and <strong>Amazon</strong>. I co-founded <strong>Alza Sales</strong>, where I run Claude as the orchestrator of a multi-agent, multi-model team that shipped a five-product platform and two native apps in under four weeks; I build privacy-first clinical AI on local LLMs; and I led AI adoption at LSEG from 10% to 90% in under a month." data-es="Soy <strong>Ricardo Ruiz</strong>: constructor nativo en IA con más de 6 años en operaciones empresariales en <strong>LSEG</strong> y <strong>Amazon</strong>. Cofundé <strong>Alza Sales</strong>, donde dirijo con Claude un equipo multiagente y multimodelo que entregó una plataforma de cinco productos y dos apps nativas en menos de cuatro semanas; construyo IA clínica con privacidad por diseño sobre LLM locales; y llevé la adopción de IA en LSEG del 10% al 90% en menos de un mes.">
-            I'm <strong>Ricardo Ruiz</strong>: an AI-native builder with 6+ years inside enterprise operations at <strong>LSEG</strong> and <strong>Amazon</strong>. I co-founded <strong>Alza Sales</strong>, where I run Claude as the orchestrator of a multi-agent, multi-model team that shipped a five-product platform and two native apps in under four weeks; I build privacy-first clinical AI on local LLMs; and I led AI adoption at LSEG from 10% to 90% in under a month.
-          </p>
-
-          <div class="hero-meta">
-            <span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Heredia, Costa Rica · Remote / Hybrid
-            </span>
-            <span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span data-en="EN (C2) · ES (Native) · PT (B1)" data-es="ES (Nativo) · EN (C2) · PT (B1)">EN (C2) · ES (Native) · PT (B1)</span>
-            </span>
-          </div>
-
-          <div class="cta-row">
-            <a class="btn btn-primary" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
-              <span data-en="Download Resume" data-es="Descargar CV">Download Resume</span>
-            </a>
-
-            <button class="btn btn-secondary" type="button" data-copy-email>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              <span data-en="Copy Email" data-es="Copiar Correo">Copy Email</span>
-            </button>
-
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/ruiz-ricardo" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-              LinkedIn
-            </a>
-
-            <a class="btn btn-ghost" href="https://github.com/riru18" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
-              GitHub
-            </a>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <p class="dash" aria-hidden="true"><i></i><b></b></p>
+          <h1>Ricardo Ruiz</h1>
+          <p class="hero__role"><span lang="en">AI agents, workflow automation and data</span><span lang="es">Agentes de IA, automatización de procesos y datos</span></p>
+          <p class="hero__text"><span lang="en">I find the workflow worth automating and ship it with AI. I bring more than six years inside enterprise operations at LSEG and Amazon. Today I also lead the technology at Alza Sales, the commerce platform I co-founded, and build clinical AI that runs entirely on a local server.</span><span lang="es">Encuentro el proceso que vale la pena automatizar y lo entrego con IA. Traigo más de seis años dentro de operaciones de LSEG y Amazon. Hoy también lidero la tecnología de Alza Sales, la plataforma de comercio que cofundé, y construyo IA clínica que corre por completo en un servidor local.</span></p>
+          <div class="hero__actions">
+            <a class="button" href="/resume.pdf" target="_blank" rel="noopener"><span lang="en">Download resume</span><span lang="es">Descargar CV</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+            <button type="button" class="button button--line" data-copy><span lang="en">Copy email</span><span lang="es">Copiar correo</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3"/></svg></button>
+            <a class="link" href="https://www.linkedin.com/in/ruiz-ricardo" target="_blank" rel="noopener">LinkedIn<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+            <a class="link" href="https://github.com/riru18" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
           </div>
         </div>
-
-        <!-- Quantitative Career Telemetry Panel -->
-        <aside class="telemetry-card" aria-label="Verified career metrics">
-          <div class="telemetry-head">
-            <span class="telemetry-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span>IMPACT_TELEMETRY · LSEG / ALZA / AMAZON</span>
-          </div>
-          <div class="telemetry-body">
-            <div class="metric-grid">
-              <div class="metric-box">
-                <div class="metric-val cyan">10→90%</div>
-                <div class="metric-label" data-en="Team AI &amp; dev tool adoption at LSEG in under 30 days" data-es="Adopción de IA y herramientas dev en LSEG en menos de 30 días">Team AI &amp; dev tool adoption at LSEG in under 30 days</div>
-              </div>
-              <div class="metric-box">
-                <div class="metric-val green">5 in 4 wk</div>
-                <div class="metric-label" data-en="Products shipped at Alza with a multi-agent AI team" data-es="Productos entregados en Alza con un equipo multiagente de IA">Products shipped at Alza with a multi-agent AI team</div>
-              </div>
-              <div class="metric-box">
-                <div class="metric-val">1,800+</div>
-                <div class="metric-label" data-en="Automated tests gating every AI-built deploy" data-es="Pruebas automáticas que controlan cada despliegue hecho con IA">Automated tests gating every AI-built deploy</div>
-              </div>
-              <div class="metric-box">
-                <div class="metric-val green">0%</div>
-                <div class="metric-label" data-en="Controllable index release defects sustained all year" data-es="Defectos controlables en lanzamientos de índices todo el año">Controllable index release defects sustained all year</div>
-              </div>
-            </div>
-
-            <!-- Visual Data Comparison Bars -->
-            <div class="telemetry-viz" aria-label="Performance comparison charts">
-              <div class="viz-row">
-                <div class="viz-head">
-                  <span data-en="T-SQL Batch Runtime" data-es="Tiempo de Lote T-SQL">T-SQL Batch Runtime</span>
-                  <span>~40m → ~10m (-75%)</span>
-                </div>
-                <div class="viz-track" role="img" aria-label="T-SQL runtime reduced from 40 minutes to 10 minutes">
-                  <span class="viz-before w100"></span>
-                  <span class="viz-after w25"></span>
-                </div>
-              </div>
-              <div class="viz-row">
-                <div class="viz-head">
-                  <span data-en="Team AI Tool Adoption" data-es="Adopción de Herramientas IA">Team AI Tool Adoption</span>
-                  <span>10% → 90% (&lt;30d)</span>
-                </div>
-                <div class="viz-track" role="img" aria-label="Team AI tool adoption increased from 10 percent to 90 percent">
-                  <span class="viz-before w10"></span>
-                  <span class="viz-after w90"></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="telemetry-foot">
-              <div class="telemetry-line">
-                <span data-en="CURRENT_ROLE" data-es="ROL_ACTUAL">CURRENT_ROLE</span>
-                <span>LSEG · Factor / Financial Data Analyst</span>
-              </div>
-              <div class="telemetry-line">
-                <span data-en="BUILDING" data-es="CONSTRUYENDO">BUILDING</span>
-                <span>Alza Sales · Co-Founder &amp; Technical Lead</span>
-              </div>
-              <div class="telemetry-line">
-                <span data-en="PRIOR_EXPERIENCE" data-es="EXPERIENCIA_PREVIA">PRIOR_EXPERIENCE</span>
-                <span>Amazon · Data Risk &amp; Fraud Analytics</span>
-              </div>
-              <div class="telemetry-line">
-                <span data-en="CONTACT" data-es="CONTACTO">CONTACT</span>
-                <span>ricardo@ricardoruiz.tech</span>
-              </div>
-            </div>
-          </div>
-        </aside>
+        <figure class="portrait">
+          <div class="portrait__ring" id="dial"><img src="/img/ricardo.webp" width="788" height="796" alt="Ricardo Ruiz"></div>
+          <figcaption><span id="clock">Heredia, Costa Rica</span><span><span lang="en">Open to remote or hybrid roles</span><span lang="es">Abierto a roles remotos o híbridos</span></span></figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- Recruiter Role-Fit Lens -->
-    <section id="impact" class="section reveal">
+    <section class="career" id="career">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow" data-en="Recruiter Quick View" data-es="Resumen para Reclutadores">Recruiter Quick View</span>
-            <h2 data-en="Where I create immediate leverage" data-es="Dónde genero impacto inmediato">Where I create immediate leverage</h2>
-            <p class="section-sub" data-en="Switch lenses below to see how my track record maps to your open role." data-es="Cambia de perspectiva para ver cómo mi experiencia encaja con tu vacante.">Switch lenses below to see how my track record maps to your open role.</p>
-          </div>
+        <div class="head" data-reveal>
+          <h2><span lang="en">Six years, drawn to scale</span><span lang="es">Seis años, dibujados a escala</span></h2>
+          <p><span lang="en">The main line is my work inside large companies. The branches are what I build outside them. Orange is what I do today.</span><span lang="es">La línea principal es mi trabajo dentro de grandes empresas. Las ramas son lo que construyo por fuera. En naranja, lo que hago hoy.</span></p>
         </div>
-
-        <div class="lens-bar" role="group" aria-label="Role fit lens">
-          <button type="button" class="lens-btn active" data-lens="fde" aria-pressed="true" data-en="Forward-Deployed AI Consulting" data-es="Consultoría de IA aplicada">Forward-Deployed AI Consulting</button>
-          <button type="button" class="lens-btn" data-lens="agents" aria-pressed="false" data-en="AI Agents &amp; Orchestration" data-es="Agentes y orquestación de IA">AI Agents &amp; Orchestration</button>
-          <button type="button" class="lens-btn" data-lens="financial" aria-pressed="false" data-en="Financial &amp; Index Data" data-es="Datos Financieros e Índices">Financial &amp; Index Data</button>
-          <button type="button" class="lens-btn" data-lens="analytics" aria-pressed="false" data-en="Analytics Engineering &amp; SQL" data-es="Ingeniería de Analítica y SQL">Analytics Engineering &amp; SQL</button>
-        </div>
-
-        <div class="lens-panel" aria-live="polite">
-          <div>
-            <h3 id="lens-title">Forward-Deployed AI Consulting</h3>
-            <p id="lens-body"></p>
-          </div>
-          <div id="lens-tags" class="lens-tags"></div>
+        <div class="career__plot" id="plot">
+          <ol>
+          <li data-id="cardioreport" data-from="2026-08" data-to="" data-lane="3"><a href="#cardioreport"><b>CardioReport</b><span class="career__role"><span lang="en">Clinical AI, D8</span><span lang="es">IA clínica, D8</span></span><span class="career__when"><span lang="en">Since Aug 2026</span><span lang="es">Desde ago 2026</span></span></a></li>
+          <li data-id="alza" data-from="2026-11" data-to="" data-lane="2"><a href="#alza"><b>Alza Sales</b><span class="career__role"><span lang="en">Co-founder</span><span lang="es">Cofundador</span></span><span class="career__when"><span lang="en">Since Nov 2026</span><span lang="es">Desde nov 2026</span></span></a></li>
+          <li data-id="jobhuntos" data-from="2026-11" data-to="" data-lane="1"><a href="#jobhuntos"><b>Job Hunt OS</b><span class="career__role"><span lang="en">Founder</span><span lang="es">Fundador</span></span><span class="career__when"><span lang="en">Since Nov 2026</span><span lang="es">Desde nov 2026</span></span></a></li>
+          <li data-id="lseg" data-from="2023-08" data-to="" data-lane="0"><a href="#lseg"><b>LSEG</b><span class="career__role"><span lang="en">Financial data analyst</span><span lang="es">Analista de datos financieros</span></span><span class="career__when"><span lang="en">Since Aug 2023</span><span lang="es">Desde ago 2023</span></span></a></li>
+          <li data-id="contract" data-from="2025-09" data-to="2026-09" data-lane="-1"><a href="#contract"><b><span lang="en">Contract analyst</span><span lang="es">Analista por contrato</span></b><span class="career__when"><span lang="en">Sep 2025 to Sep 2026</span><span lang="es">Sep 2025 a sep 2026</span></span></a></li>
+          <li data-id="amazon" data-from="2020-08" data-to="2023-08" data-lane="0"><a href="#amazon"><b>Amazon</b><span class="career__role"><span lang="en">Fraud and data risk</span><span lang="es">Fraude y riesgo de datos</span></span><span class="career__when"><span lang="en">Aug 2020 to Aug 2023</span><span lang="es">Ago 2020 a ago 2023</span></span></a></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="section reveal">
+    <section class="results" id="results">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow" data-en="Track Record" data-es="Trayectoria">Track Record</span>
-            <h2 data-en="Experience" data-es="Experiencia Profesional">Experience</h2>
-            <p class="section-sub" data-en="AI products I co-founded and lead, plus measurable outcomes across global financial markets, enterprise supply chains and multilingual risk operations." data-es="Productos de IA que cofundé y lidero, y resultados medibles en mercados financieros globales, cadenas de suministro y operaciones multilingües de riesgo.">AI products I co-founded and lead, plus measurable outcomes across global financial markets, enterprise supply chains and multilingual risk operations.</p>
-          </div>
+        <div class="head" data-reveal><h2><span lang="en">What changed because I was there</span><span lang="es">Lo que cambió con mi trabajo</span></h2></div>
+        <ul class="results__list">
+        <li data-reveal>
+          <div class="result__copy"><h3><span lang="en">10% to 90%</span><span lang="es">Del 10% al 90%</span></h3><p><span lang="en">of the team using AI and standard development tools, in under a month.</span><span lang="es">del equipo usando IA y herramientas de desarrollo estándar, en menos de un mes.</span></p></div>
+          <div class="result__draw" aria-hidden="true"><div class="bars" style="--ticks:10"><p><span><span lang="en">Before</span><span lang="es">Antes</span></span><i style="--w:10%"></i></p><p class="on"><span><span lang="en">After</span><span lang="es">Después</span></span><i style="--w:90%"></i></p></div></div>
+          <p class="result__who">LSEG</p>
+        </li>
+        <li data-reveal>
+          <div class="result__copy"><h3><span lang="en">40 to 10 minutes</span><span lang="es">De 40 a 10 minutos</span></h3><p><span lang="en">per T-SQL batch, approximately, after reworking indexes, CTEs and temp tables.</span><span lang="es">por lote de T-SQL, aproximadamente, tras rehacer índices, CTE y tablas temporales.</span></p></div>
+          <div class="result__draw" aria-hidden="true"><div class="bars" style="--ticks:4"><p><span><span lang="en">Before</span><span lang="es">Antes</span></span><i style="--w:100%"></i></p><p class="on"><span><span lang="en">After</span><span lang="es">Después</span></span><i style="--w:25%"></i></p></div></div>
+          <p class="result__who">LSEG</p>
+        </li>
+        <li data-reveal>
+          <div class="result__copy"><h3><span lang="en">0% controllable errors</span><span lang="es">0% de errores controlables</span></h3><p><span lang="en">in index releases, all year, as the final authority on data quality.</span><span lang="es">en lanzamientos de índices, todo el año, como autoridad final de calidad de datos.</span></p></div>
+          <div class="result__draw" aria-hidden="true"><div class="flat"><span><span lang="en">12 months</span><span lang="es">12 meses</span></span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <p class="result__who">LSEG</p>
+        </li>
+        <li data-reveal>
+          <div class="result__copy"><h3><span lang="en">14% over target</span><span lang="es">14% sobre la meta</span></h3><p><span lang="en">or more, frequently, while keeping a 0% defect rate over the final 12 months.</span><span lang="es">o más, con frecuencia, y con 0% de defectos en los últimos 12 meses.</span></p></div>
+          <div class="result__draw" aria-hidden="true"><div class="bars" style="--ticks:1"><p><span><span lang="en">Target</span><span lang="es">Meta</span></span><i style="--w:80%"></i></p><p class="on"><span><span lang="en">Result</span><span lang="es">Resultado</span></span><i style="--w:91.2%"></i></p></div></div>
+          <p class="result__who">Amazon</p>
+        </li>
+        <li data-reveal>
+          <div class="result__copy"><h3><span lang="en">5 products, 2 native apps</span><span lang="es">5 productos, 2 apps nativas</span></h3><p><span lang="en">shipped in under four weeks, with 1,800+ automated tests before every deploy.</span><span lang="es">entregados en menos de cuatro semanas, con más de 1,800 pruebas automáticas antes de cada despliegue.</span></p></div>
+          <div class="result__draw" aria-hidden="true"><div class="blocks"><span><span lang="en">4 weeks</span><span lang="es">4 semanas</span></span><i></i><i></i><i></i><i></i><i></i><i class="app"></i><i class="app"></i></div></div>
+          <p class="result__who">Alza Sales</p>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="head" data-reveal>
+          <h2><span lang="en">Experience</span><span lang="es">Experiencia</span></h2>
+          <p><span lang="en">Choose the role you are filling and the achievements that fit it stay lit.</span><span lang="es">Elige el puesto que buscas llenar y quedan encendidos los logros que encajan.</span></p>
         </div>
-
-        <div class="timeline">
-          <!-- Alza Sales -->
-          <article class="role-card current">
-            <div class="role-top">
-              <div>
-                <div class="role-company">
-                  <h3>Alza Sales</h3>
-                  <span class="company-tag" data-en="Co-Founder · Current" data-es="Cofundador · Actual">Co-Founder · Current</span>
-                </div>
-                <div class="role-title" data-en="Co-Founder &amp; Technical Lead · Costa Rica / Venezuela (remote)" data-es="Cofundador y líder técnico · Costa Rica / Venezuela (remoto)">Co-Founder &amp; Technical Lead · Costa Rica / Venezuela (remote)</div>
-              </div>
-              <div class="role-date" data-en="Nov 2026 – Present" data-es="Nov 2026 – Actualidad">Nov 2026 – Present</div>
-            </div>
-
-            <div class="impact-pills">
-              <span class="impact-pill"><strong>5</strong> <span data-en="products in under 4 weeks" data-es="productos en menos de 4 semanas">products in under 4 weeks</span></span>
-              <span class="impact-pill"><strong>1,800+</strong> <span data-en="automated tests" data-es="pruebas automáticas">automated tests</span></span>
-              <span class="impact-pill"><strong>46</strong> <span data-en="AI-agent sprints" data-es="sprints con agentes de IA">AI-agent sprints</span></span>
-              <span class="impact-pill"><strong>iOS + Android</strong> <span data-en="native apps" data-es="apps nativas">native apps</span></span>
-            </div>
-
-            <ul class="role-bullets">
-              <li data-en="Co-founded a commerce and advisory platform for small businesses with <strong>non-technical co-founders</strong>; I turn their reviews and meeting transcripts into written decisions and specifications, then deliver the result for approval, typically <strong>within 24–48 hours</strong>." data-es="Cofundé una plataforma de comercio y asesoría para pequeños negocios con <strong>cofundadores no técnicos</strong>; convierto sus revisiones y transcripciones de reuniones en decisiones y especificaciones escritas, y entrego el resultado para aprobación, normalmente <strong>en 24–48 horas</strong>.">Co-founded a commerce and advisory platform for small businesses with <strong>non-technical co-founders</strong>; I turn their reviews and meeting transcripts into written decisions and specifications, then deliver the result for approval, typically <strong>within 24–48 hours</strong>.</li>
-              <li data-en="Shipped a <strong>five-product ecosystem in under four weeks</strong>: seller workspace (Dash), CRM (Force), single sign-on (Alza ID), public storefronts with payment-proof and card checkout (Store) and the marketing site, on Cloudflare Workers, D1 and Durable Objects; plus <strong>native iOS and Android apps</strong> (React Native / Expo) on TestFlight and Google Play testing." data-es="Entregué un <strong>ecosistema de cinco productos en menos de cuatro semanas</strong>: espacio del vendedor (Dash), CRM (Force), inicio de sesión único (Alza ID), tiendas públicas con comprobante de pago y tarjeta (Store) y el sitio de marketing, sobre Cloudflare Workers, D1 y Durable Objects; además de <strong>apps nativas para iOS y Android</strong> (React Native / Expo) en TestFlight y pruebas de Google Play.">Shipped a <strong>five-product ecosystem in under four weeks</strong>: seller workspace (Dash), CRM (Force), single sign-on (Alza ID), public storefronts with payment-proof and card checkout (Store) and the marketing site, on Cloudflare Workers, D1 and Durable Objects; plus <strong>native iOS and Android apps</strong> (React Native / Expo) on TestFlight and Google Play testing.</li>
-              <li data-en="Designed and operate the <strong>multi-agent delivery system</strong> behind it: Claude Code as orchestrator, specialised agent profiles, one written brief per task, isolated Git worktrees and release gates; <strong>1,100+ commits across 46 sprints</strong> with <strong>1,800+ automated tests</strong> before every deploy." data-es="Diseñé y opero el <strong>sistema de entrega multiagente</strong> detrás: Claude Code como orquestador, perfiles de agentes especializados, un brief escrito por tarea, worktrees de Git aislados y compuertas de publicación; <strong>más de 1.100 commits en 46 sprints</strong> con <strong>más de 1.800 pruebas automáticas</strong> antes de cada despliegue.">Designed and operate the <strong>multi-agent delivery system</strong> behind it: Claude Code as orchestrator, specialised agent profiles, one written brief per task, isolated Git worktrees and release gates; <strong>1,100+ commits across 46 sprints</strong> with <strong>1,800+ automated tests</strong> before every deploy.</li>
-              <li data-en="Ran a <strong>five-lane, four-model UX/UI audit</strong> (0 critical findings), condensed it into seven yes/no decisions for the founders and shipped every approved fix within two days." data-es="Hice una <strong>auditoría de UX/UI en cinco frentes con cuatro modelos</strong> (0 hallazgos críticos), la resumí en siete decisiones de sí/no para los fundadores y publiqué cada arreglo aprobado en dos días.">Ran a <strong>five-lane, four-model UX/UI audit</strong> (0 critical findings), condensed it into seven yes/no decisions for the founders and shipped every approved fix within two days.</li>
-              <li data-en="Set the <strong>human-in-the-loop rules</strong>: founder approval for brand-facing pages, secrets and migrations; agents barred from production logins. Integrated the <strong>WhatsApp Business API</strong>, ONVO and Stripe payments and the MercadoLibre API, and led discovery for the first investor-client's <strong>Odoo ERP</strong> integration." data-es="Definí las <strong>reglas de humano en el ciclo</strong>: aprobación de los fundadores para páginas de marca, secretos y migraciones; agentes sin acceso a producción. Integré la <strong>API de WhatsApp Business</strong>, pagos con ONVO y Stripe y la API de MercadoLibre, y lideré el descubrimiento de la integración con <strong>Odoo ERP</strong> del primer cliente inversionista.">Set the <strong>human-in-the-loop rules</strong>: founder approval for brand-facing pages, secrets and migrations; agents barred from production logins. Integrated the <strong>WhatsApp Business API</strong>, ONVO and Stripe payments and the MercadoLibre API, and led discovery for the first investor-client's <strong>Odoo ERP</strong> integration.</li>
+        <div class="lens" data-reveal>
+          <div class="lens__keys" role="group" data-label-en="Role you are filling" data-label-es="Puesto que buscas llenar">
+            <button type="button" data-lens="" aria-pressed="true"><span lang="en">Everything</span><span lang="es">Todo</span></button>
+            <button type="button" data-lens="fde" aria-pressed="false"><span lang="en">Applied AI consulting</span><span lang="es">Consultoría de IA aplicada</span></button>
+            <button type="button" data-lens="agents" aria-pressed="false"><span lang="en">AI agents</span><span lang="es">Agentes de IA</span></button>
+            <button type="button" data-lens="financial" aria-pressed="false"><span lang="en">Financial and index data</span><span lang="es">Datos financieros e índices</span></button>
+            <button type="button" data-lens="analytics" aria-pressed="false"><span lang="en">Analytics and SQL</span><span lang="es">Analítica y SQL</span></button>
+          </div>
+          <p class="lens__text" aria-live="polite"><span data-lens-text="fde" hidden><span lang="en">I start inside the problem: how the work is really done, whether it needs an agent at all, and what a person must keep approving.</span><span lang="es">Empiezo dentro del problema: cómo se hace el trabajo de verdad, si hace falta un agente y qué debe seguir aprobando una persona.</span></span><span data-lens-text="agents" hidden><span lang="en">I run teams of specialised agents with written briefs, a model chosen for each task and tests before every deploy.</span><span lang="es">Dirijo equipos de agentes especializados con encargos escritos, un modelo elegido para cada tarea y pruebas antes de cada despliegue.</span></span><span data-lens-text="financial" hidden><span lang="en">At LSEG I have the last word on data quality for index releases of 500 to 10,000+ securities.</span><span lang="es">En LSEG tengo la última palabra sobre la calidad de datos en índices de 500 a más de 10,000 valores.</span></span><span data-lens-text="analytics" hidden><span lang="en">I replace slow, manual data work with parameterised automation that other people can maintain.</span><span lang="es">Cambio trabajo de datos lento y manual por automatización parametrizada que otras personas pueden mantener.</span></span><b id="count" hidden></b></p>
+        </div>
+        <div class="roles" id="roles">
+          <svg class="rail" aria-hidden="true"><path class="rail__track"/><path class="rail__live"/><g></g></svg>
+          <h3 class="roles__group"><span lang="en">AI products and consulting</span><span lang="es">Productos de IA y consultoría</span></h3>
+          <article class="role" id="alza">
+            <header class="role__head">
+              <h4>Alza Sales</h4>
+              <p class="role__title"><span lang="en">Co-Founder and Technical Lead</span><span lang="es">Cofundador y líder técnico</span></p>
+              <p class="role__when"><span lang="en">Nov 2026 to today</span><span lang="es">Nov 2026 a hoy</span><br><span lang="en">Costa Rica and Venezuela, remote</span><span lang="es">Costa Rica y Venezuela, remoto</span></p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="fde"><span lang="en">Co-founded a commerce and advisory platform for small businesses with <strong>non-technical co-founders</strong>. I turn their reviews and meeting transcripts into written decisions and specifications, and deliver the result for approval, typically <strong>within 24 to 48 hours</strong>.</span><span lang="es">Cofundé una plataforma de comercio y asesoría para pequeños negocios con <strong>cofundadores no técnicos</strong>. Convierto sus revisiones y transcripciones de reuniones en decisiones y especificaciones escritas, y entrego el resultado para aprobación, normalmente <strong>en 24 a 48 horas</strong>.</span></li>
+              <li data-fit="agents"><span lang="en">Shipped <strong>five products in under four weeks</strong>: seller workspace (Dash), CRM (Force), single sign-on (Alza ID), public storefronts with payment-proof and card checkout (Store) and the marketing site, on Cloudflare Workers, D1 and Durable Objects. Plus <strong>native iOS and Android apps</strong> in React Native, on TestFlight and Google Play testing.</span><span lang="es">Entregué <strong>cinco productos en menos de cuatro semanas</strong>: espacio del vendedor (Dash), CRM (Force), inicio de sesión único (Alza ID), tiendas públicas con comprobante de pago y tarjeta (Store) y el sitio de marketing, sobre Cloudflare Workers, D1 y Durable Objects. Además, <strong>apps nativas para iOS y Android</strong> en React Native, en TestFlight y pruebas de Google Play.</span></li>
+              <li data-fit="agents"><span lang="en">Designed and operate the <strong>multi-agent delivery system</strong> behind it: Claude Code as orchestrator, specialised agent profiles, one written brief per task, isolated Git worktrees and release gates. <strong>1,100+ commits across 46 sprints</strong>, with <strong>1,800+ automated tests</strong> that must pass before every deploy.</span><span lang="es">Diseñé y opero el <strong>sistema de entrega multiagente</strong> que lo hace posible: Claude Code como orquestador, perfiles de agentes especializados, un encargo escrito por tarea, worktrees de Git aislados y controles antes de publicar. <strong>Más de 1,100 commits en 46 sprints</strong>, con <strong>más de 1,800 pruebas automáticas</strong> que deben pasar antes de cada despliegue.</span></li>
+              <li data-fit="agents"><span lang="en">Route work across Claude, GPT, DeepSeek, Amazon and a local open-weight model by difficulty, cost and data sensitivity, and verify in the logs which model actually answered.</span><span lang="es">Reparto el trabajo entre Claude, GPT, DeepSeek, Amazon y un modelo abierto local según dificultad, costo y sensibilidad de los datos, y compruebo en los registros qué modelo respondió de verdad.</span></li>
+              <li data-fit="fde agents"><span lang="en">Ran a <strong>five-lane, four-model UX/UI audit</strong> (0 critical findings), condensed it into seven yes/no decisions for the founders and shipped every approved fix within two days.</span><span lang="es">Hice una <strong>auditoría de UX/UI en cinco frentes con cuatro modelos</strong> (0 hallazgos críticos), la resumí en siete decisiones de sí o no para los fundadores y publiqué cada arreglo aprobado en dos días.</span></li>
+              <li data-fit="fde agents"><span lang="en">Set the <strong>human-in-the-loop rules</strong>: founder approval for brand-facing pages, production secrets and database migrations; agents barred from production logins and key stores.</span><span lang="es">Definí las <strong>reglas de supervisión humana</strong>: aprobación de los fundadores para páginas de marca, secretos de producción y migraciones de base de datos; agentes sin acceso a producción ni a las llaves.</span></li>
+              <li data-fit="fde"><span lang="en">Integrated the <strong>WhatsApp Business API</strong>, ONVO and Stripe payments and the MercadoLibre API, and led discovery for the first investor-client's <strong>Odoo ERP</strong> integration, designed so a person approves every order.</span><span lang="es">Integré la <strong>API de WhatsApp Business</strong>, pagos con ONVO y Stripe y la API de MercadoLibre, y lideré el descubrimiento de la integración con <strong>Odoo ERP</strong> del primer cliente inversionista, pensada para que una persona apruebe cada pedido.</span></li>
             </ul>
           </article>
-
-          <!-- D8 CardioReport -->
-          <article class="role-card current">
-            <div class="role-top">
-              <div>
-                <div class="role-company">
-                  <h3>D8 Engineering &amp; Development</h3>
-                  <span class="company-tag neutral" data-en="Clinical AI" data-es="IA clínica">Clinical AI</span>
-                </div>
-                <div class="role-title" data-en="AI Solutions Engineer · CardioReport · Costa Rica" data-es="AI Solutions Engineer · CardioReport · Costa Rica">AI Solutions Engineer · CardioReport · Costa Rica</div>
-              </div>
-              <div class="role-date" data-en="Aug 2026 – Present" data-es="Ago 2026 – Actualidad">Aug 2026 – Present</div>
-            </div>
-
-            <div class="impact-pills">
-              <span class="impact-pill"><strong>100%</strong> <span data-en="local inference" data-es="inferencia local">local inference</span></span>
-              <span class="impact-pill"><strong>36</strong> <span data-en="reports analysed" data-es="informes analizados">reports analysed</span></span>
-              <span class="impact-pill"><strong>~3,000</strong> <span data-en="registry rows mapped" data-es="filas de registro mapeadas">registry rows mapped</span></span>
-            </div>
-
-            <ul class="role-bullets">
-              <li data-en="Replacing a cardiologist's three-stage manual pipeline at a <strong>public hospital</strong> (paper intake, free-form report writing, manual Excel re-entry) with structured intake, a guided report generator and an automatically populated registry." data-es="Reemplazo el flujo manual de tres etapas de un cardiólogo en un <strong>hospital público</strong> (registro en papel, informe libre y recaptura en Excel) por un registro estructurado, un generador guiado de informes y una base de datos que se llena sola.">Replacing a cardiologist's three-stage manual pipeline at a <strong>public hospital</strong> (paper intake, free-form report writing, manual Excel re-entry) with structured intake, a guided report generator and an automatically populated registry.</li>
-              <li data-en="Ran the discovery offline over <strong>36 historical reports and ~3,000 registry rows</strong>: section map, an ACC/AHA/SCAI-aligned report template, a PostgreSQL schema, an NCDR CathPCI crosswalk and the physician's sign-off question set." data-es="Hice el descubrimiento sin conexión sobre <strong>36 informes históricos y unas 3.000 filas de registro</strong>: mapa de secciones, plantilla alineada con ACC/AHA/SCAI, esquema PostgreSQL, equivalencias con NCDR CathPCI y el cuestionario para la aprobación del médico.">Ran the discovery offline over <strong>36 historical reports and ~3,000 registry rows</strong>: section map, an ACC/AHA/SCAI-aligned report template, a PostgreSQL schema, an NCDR CathPCI crosswalk and the physician's sign-off question set.</li>
-              <li data-en="Built for regulated data (<strong>Costa Rican Law 8968</strong>): all inference on a <strong>local GPU server</strong>, a gateway that refuses non-private endpoints, de-identification before every model call, row-level security, envelope encryption, a hash-chained audit ledger and a claim checker before the physician signs." data-es="Diseñado para datos regulados (<strong>Ley 8968 de Costa Rica</strong>): toda la inferencia en un <strong>servidor GPU local</strong>, un gateway que rechaza endpoints no privados, desidentificación antes de cada llamada al modelo, seguridad por filas, cifrado de sobre, una bitácora de auditoría encadenada por hash y un verificador de afirmaciones antes de que el médico firme.">Built for regulated data (<strong>Costa Rican Law 8968</strong>): all inference on a <strong>local GPU server</strong>, a gateway that refuses non-private endpoints, de-identification before every model call, row-level security, envelope encryption, a hash-chained audit ledger and a claim checker before the physician signs.</li>
+          <article class="role" id="cardioreport">
+            <header class="role__head">
+              <h4>D8 Engineering &amp; Development</h4>
+              <p class="role__title">AI Solutions Engineer, CardioReport</p>
+              <p class="role__when"><span lang="en">Aug 2026 to today</span><span lang="es">Ago 2026 a hoy</span><br>Costa Rica</p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="fde"><span lang="en">Replacing a cardiologist's three-stage manual pipeline at a <strong>public hospital</strong> (paper intake, free-form report writing, manual Excel re-entry) with structured intake, a guided report generator and a registry that fills itself.</span><span lang="es">Reemplazo el flujo manual de tres etapas de un cardiólogo en un <strong>hospital público</strong> (registro en papel, informe libre y recaptura en Excel) por un registro estructurado, un generador guiado de informes y una base de datos que se llena sola.</span></li>
+              <li data-fit="fde analytics"><span lang="en">Ran the discovery offline over <strong>36 historical reports and about 3,000 registry rows</strong>: section map, a report template aligned with ACC/AHA/SCAI, a PostgreSQL schema, an NCDR CathPCI crosswalk and the question set for the physician's sign-off.</span><span lang="es">Hice el descubrimiento sin conexión sobre <strong>36 informes históricos y unas 3,000 filas de registro</strong>: mapa de secciones, plantilla alineada con ACC/AHA/SCAI, esquema PostgreSQL, equivalencias con NCDR CathPCI y el cuestionario para la aprobación del médico.</span></li>
+              <li data-fit="agents fde"><span lang="en">Designed for regulated data (<strong>Costa Rican Law 8968</strong>): all inference on a <strong>local GPU server</strong>, a gateway that refuses non-private addresses, de-identification before every model call, row-level security, envelope encryption, a hash-chained audit ledger and a claim checker before the physician signs.</span><span lang="es">Diseñado para datos regulados (<strong>Ley 8968 de Costa Rica</strong>): toda la inferencia en un <strong>servidor GPU local</strong>, un gateway que rechaza direcciones no privadas, desidentificación antes de cada llamada al modelo, seguridad por filas, cifrado de sobre, una bitácora de auditoría encadenada por hash y un verificador de afirmaciones antes de que el médico firme.</span></li>
             </ul>
           </article>
-
-          <!-- LSEG -->
-          <article class="role-card current">
-            <div class="role-top">
-              <div>
-                <div class="role-company">
-                  <h3>LSEG (London Stock Exchange Group)</h3>
-                  <span class="company-tag" data-en="Current" data-es="Actual">Current</span>
-                </div>
-                <div class="role-title">Factor Analyst / Financial Data Analyst · Costa Rica</div>
-              </div>
-              <div class="role-date" data-en="Aug 2023 – Present" data-es="Ago 2023 – Actualidad">Aug 2023 – Present</div>
-            </div>
-
-            <div class="impact-pills">
-              <span class="impact-pill"><strong>~75%</strong> <span data-en="faster SQL batches" data-es="lotes SQL más rápidos">faster SQL batches</span></span>
-              <span class="impact-pill"><strong>10% → 90%</strong> <span data-en="AI tool adoption" data-es="adopción de IA">AI tool adoption</span></span>
-              <span class="impact-pill"><strong>1,904+</strong> <span data-en="J.P. Morgan AWD securities" data-es="valores J.P. Morgan AWD">J.P. Morgan AWD securities</span></span>
-              <span class="impact-pill"><strong>0%</strong> <span data-en="controllable defects" data-es="defectos controlables">controllable defects</span></span>
-              <span class="impact-pill"><strong>RAG</strong> <span data-en="grounded AI agent" data-es="agente de IA con datos verificados">grounded AI agent</span></span>
-            </div>
-
-            <ul class="role-bullets">
-              <li data-en="Led a department-wide automation initiative with <strong>6 analysts across the U.S. and Costa Rica</strong>, standardizing data validation, cleansing, and processing for equity indices covering <strong>500 to 10,000+ securities</strong>." data-es="Lideré una iniciativa departamental de automatización con <strong>6 analistas en EE. UU. y Costa Rica</strong>, estandarizando validación y limpieza para índices de <strong>500 a 10,000+ valores</strong>.">Led a department-wide automation initiative with <strong>6 analysts across the U.S. and Costa Rica</strong>, standardizing data validation, cleansing, and processing for equity indices covering <strong>500 to 10,000+ securities</strong>.</li>
-              <li data-en="Spearheaded <strong>AI integration</strong>, lifting team adoption of AI and standardized development tools from <strong>10% to 90% in under a month</strong> via license allocation, stakeholder alignment, and live proofs of concept." data-es="Impulsé la <strong>integración de IA</strong>, elevando la adopción de herramientas estandarizadas y de IA del <strong>10% al 90% en menos de un mes</strong> mediante pruebas de concepto y alineación con liderazgo.">Spearheaded <strong>AI integration</strong>, lifting team adoption of AI and standardized development tools from <strong>10% to 90% in under a month</strong> via license allocation, stakeholder alignment, and live proofs of concept.</li>
-              <li data-en="Built a <strong>retrieval-augmented generation (RAG)</strong> pipeline over the <strong>Worldscope Fundamentals</strong> definitions guide, so an AI agent grounds its calculations in documented, deterministic field definitions instead of the model's memory." data-es="Construí un pipeline de <strong>generación aumentada por recuperación (RAG)</strong> sobre la guía de definiciones de <strong>Worldscope Fundamentals</strong>, para que un agente de IA base sus cálculos en definiciones documentadas y deterministas en lugar de la memoria del modelo.">Built a <strong>retrieval-augmented generation (RAG)</strong> pipeline over the <strong>Worldscope Fundamentals</strong> definitions guide, so an AI agent grounds its calculations in documented, deterministic field definitions instead of the model's memory.</li>
-              <li data-en="Engineered parameterized <strong>T-SQL automation</strong> for validation and index review, cutting query and batch runtimes by <strong>~75% (~40 → ~10 min)</strong> through indexing strategies, CTEs, and temp tables." data-es="Construí automatización parametrizada en <strong>T-SQL</strong>, reduciendo tiempos de consulta y lotes en <strong>~75% (~40 → ~10 min)</strong> mediante indexación, CTEs y tablas temporales.">Engineered parameterized <strong>T-SQL automation</strong> for validation and index review, cutting query and batch runtimes by <strong>~75% (~40 → ~10 min)</strong> through indexing strategies, CTEs, and temp tables.</li>
-              <li data-en="Completed <strong>100% of the J.P. Morgan AWD index review (1,904+ securities) in under 2 weeks</strong> with zero controllable defects; serve as final data-quality authority and audit liaison for index releases." data-es="Completé el <strong>100% de la revisión del índice J.P. Morgan AWD (1,904+ valores) en menos de 2 semanas</strong> con cero defectos; fungiendo como autoridad final de calidad de datos y enlace de auditoría.">Completed <strong>100% of the J.P. Morgan AWD index review (1,904+ securities) in under 2 weeks</strong> with zero controllable defects; serve as final data-quality authority and audit liaison for index releases.</li>
-              <li data-en="Diagnose missing <strong>FTSE Russell</strong> factor values and validate <strong>Worldscope</strong> data using T-SQL and <strong>Hampel outlier detection</strong>; provide on-call production support and onboard new hires on T-SQL, Git, and GitHub Copilot." data-es="Diagnostico factores faltantes de <strong>FTSE Russell</strong> y valido datos de <strong>Worldscope</strong> con T-SQL y <strong>detección de atípicos Hampel</strong>; brindo soporte en producción y capacito a nuevos ingresos en T-SQL, Git y GitHub Copilot.">Diagnose missing <strong>FTSE Russell</strong> factor values and validate <strong>Worldscope</strong> data using T-SQL and <strong>Hampel outlier detection</strong>; provide on-call production support and onboard new hires on T-SQL, Git, and GitHub Copilot.</li>
+          <article class="role" id="jobhuntos">
+            <header class="role__head">
+              <h4>Job Hunt OS</h4>
+              <p class="role__title"><span lang="en">Founder and Builder</span><span lang="es">Fundador y desarrollador</span></p>
+              <p class="role__when"><span lang="en">Nov 2026 to today</span><span lang="es">Nov 2026 a hoy</span><br><span lang="en">Web, iPhone and Android</span><span lang="es">Web, iPhone y Android</span></p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="agents fde"><span lang="en">Built and launched a job-search product from a written spec through <strong>14 phases with AI coding agents</strong>: web app, iPhone app on the App Store, Android app in Google Play testing, English and Spanish, isolated storage per user, subscriptions and <strong>430+ tests</strong>.</span><span lang="es">Construí y lancé un producto de búsqueda de empleo desde una especificación escrita, en <strong>14 fases con agentes de IA</strong>: app web, app de iPhone en el App Store, app de Android en pruebas de Google Play, español e inglés, almacenamiento aislado por usuario, suscripciones y <strong>más de 430 pruebas</strong>.</span></li>
+              <li data-fit="analytics"><span lang="en">Automated the search end to end: hourly Python fetchers on GitHub Actions over company career pages, job boards and <strong>seven applicant-tracking systems</strong>, an explainable match score with embeddings, and push and Telegram alerts.</span><span lang="es">Automaticé la búsqueda de punta a punta: recolectores en Python cada hora sobre GitHub Actions en páginas de empleo, bolsas y <strong>siete sistemas ATS</strong>, un puntaje de compatibilidad explicable con embeddings y alertas push y por Telegram.</span></li>
+              <li data-fit="agents"><span lang="en">Shipped AI features with explicit limits: a CV tailored to each posting that reuses the candidate's bullets word for word and flags any inferred skill, under a hard AI budget of <strong>about USD 3 a month</strong> for the whole product.</span><span lang="es">Entregué funciones de IA con límites explícitos: un CV adaptado a cada vacante que reutiliza los logros del candidato palabra por palabra y marca toda habilidad inferida, con un tope de IA de <strong>unos 3 dólares al mes</strong> para todo el producto.</span></li>
+              <li data-fit="fde agents"><span lang="en">Designed human-in-the-loop email triage: recruiter replies are classified and linked to applications; confident cases update the status with an undo, uncertain ones wait for the person.</span><span lang="es">Diseñé el triaje de correos con supervisión humana: las respuestas de reclutadores se clasifican y se enlazan a cada postulación; los casos seguros actualizan el estado y se pueden deshacer, los dudosos esperan a la persona.</span></li>
             </ul>
           </article>
-
-          <!-- Self-Employed Contract -->
-          <article class="role-card">
-            <div class="role-top">
-              <div>
-                <div class="role-company">
-                  <h3 data-en="Contract Data Analyst" data-es="Analista de Datos Independiente">Contract Data Analyst</h3>
-                  <span class="company-tag neutral" data-en="Consulting · NDA" data-es="Consultoría · NDA">Consulting · NDA</span>
-                </div>
-                <div class="role-title" data-en="Self-Employed · U.S. &amp; European Operations (Remote from Costa Rica)" data-es="Independiente · Operaciones EE. UU. y Europa (Remoto desde Costa Rica)">Self-Employed · U.S. &amp; European Operations (Remote from Costa Rica)</div>
-              </div>
-              <div class="role-date" data-en="Sep 2025 – Sep 2026" data-es="Sep 2025 – Sep 2026">Sep 2025 – Sep 2026</div>
-            </div>
-
-            <div class="impact-pills">
-              <span class="impact-pill"><strong>PLX + Apps Script</strong> <span data-en="reporting pipelines" data-es="pipelines de reportes">reporting pipelines</span></span>
-              <span class="impact-pill"><strong>US &amp; EU</strong> <span data-en="rack-build inventory forecasting" data-es="pronóstico de inventario">rack-build inventory forecasting</span></span>
-            </div>
-
-            <ul class="role-bullets">
-              <li data-en="Delivered automated inventory reporting for a <strong>confidential technology client's networking rack builds</strong> across U.S. and European sites using <strong>PLX scripts, Apps Script automations, and validated Google Sheets models</strong>." data-es="Entregué reportes automatizados de inventario para despliegues de racks de red de un <strong>cliente tecnológico confidencial</strong> en EE. UU. y Europa usando <strong>scripts PLX, Apps Script y modelos validados en Google Sheets</strong>.">Delivered automated inventory reporting for a <strong>confidential technology client's networking rack builds</strong> across U.S. and European sites using <strong>PLX scripts, Apps Script automations, and validated Google Sheets models</strong>.</li>
-              <li data-en="Forecasted material shortages from supplier lead times, recommended mitigation options, and coordinated cross-site inventory transfers and escalations." data-es="Pronostiqué faltantes a partir de tiempos de entrega, recomendé planes de mitigación y coordiné traslados de inventario y escalamientos entre sitios.">Forecasted material shortages from supplier lead times, recommended mitigation options, and coordinated cross-site inventory transfers and escalations.</li>
+          <article class="role" id="lab">
+            <header class="role__head">
+              <h4><span lang="en">Local AI lab</span><span lang="es">Laboratorio de IA local</span></h4>
+              <p class="role__title"><span lang="en">Self-directed</span><span lang="es">Por cuenta propia</span></p>
+              <p class="role__when"><span lang="en">2026 to today</span><span lang="es">2026 a hoy</span><br>Heredia, Costa Rica</p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="agents"><span lang="en">Run open-weight LLMs on my own multi-GPU workstation (llama.cpp, GGUF) behind an OpenAI-compatible endpoint, measure latency and context limits, and give them the work that must stay private or cost nothing.</span><span lang="es">Corro LLM de pesos abiertos en mi propia estación multi-GPU (llama.cpp, GGUF) detrás de un endpoint compatible con OpenAI, mido latencia y límites de contexto, y les asigno el trabajo que debe quedarse privado o no costar nada.</span></li>
+              <li data-fit="agents analytics"><span lang="en">Built an AI usage dashboard (Cloudflare Worker and D1) that records plan consumption across three AI providers every hour, to plan capacity and decide which model gets which task.</span><span lang="es">Construí un panel de uso de IA (Cloudflare Worker y D1) que registra cada hora el consumo de planes de tres proveedores, para planificar capacidad y decidir qué modelo recibe cada tarea.</span></li>
             </ul>
           </article>
-
-          <!-- Amazon -->
-          <article class="role-card">
-            <div class="role-top">
-              <div>
-                <div class="role-company">
-                  <h3>Amazon</h3>
-                  <span class="company-tag neutral" data-en="3 Years · Promoted" data-es="3 Años · Promovido">3 Years · Promoted</span>
-                </div>
-                <div class="role-title">Data Risk Management Coordinator (2021–2023) &amp; Data Investigation Specialist I (2020–2021) · Costa Rica</div>
-              </div>
-              <div class="role-date" data-en="Aug 2020 – Aug 2023" data-es="Ago 2020 – Ago 2023">Aug 2020 – Aug 2023</div>
-            </div>
-
-            <div class="impact-pills">
-              <span class="impact-pill"><strong>+14%</strong> <span data-en="above productivity targets" data-es="sobre metas de productividad">above productivity targets</span></span>
-              <span class="impact-pill"><strong>0%</strong> <span data-en="defect rate (12 consecutive months)" data-es="tasa de defectos (12 meses seguidos)">defect rate (12 consecutive months)</span></span>
-              <span class="impact-pill"><strong>3</strong> <span data-en="languages investigated" data-es="idiomas investigados">languages investigated</span></span>
-            </div>
-
-            <ul class="role-bullets">
-              <li data-en="Investigated multilingual Kindle Direct Publishing content (EN, ES, PT) for fraud, consistently outperforming productivity targets by <strong>14%+</strong> while maintaining a <strong>0% defect rate over the final 12 months</strong>." data-es="Investigué fraude en contenido multilingüe de Kindle Direct Publishing (EN, ES, PT), superando las metas de productividad en <strong>+14%</strong> con <strong>0% de defectos durante los últimos 12 meses</strong>.">Investigated multilingual Kindle Direct Publishing content (EN, ES, PT) for fraud, consistently outperforming productivity targets by <strong>14%+</strong> while maintaining a <strong>0% defect rate over the final 12 months</strong>.</li>
-              <li data-en="Maintained and refined <strong>MySQL queries and master trackers</strong> underpinning real-time data integrity and fraud analytics." data-es="Mantuve y optimicé consultas <strong>MySQL y registros maestros</strong> que respaldaban la integridad de datos e investigaciones de fraude.">Maintained and refined <strong>MySQL queries and master trackers</strong> underpinning real-time data integrity and fraud analytics.</li>
-              <li data-en="Built <strong>Excel VBA automation macros</strong> that improved investigation accuracy, cleaned large datasets, and codified emerging fraud patterns into team SOPs." data-es="Desarrollé <strong>macros en Excel VBA</strong> que aumentaron la precisión investigativa, limpié grandes volúmenes de datos y documenté patrones de fraude en SOPs del equipo.">Built <strong>Excel VBA automation macros</strong> that improved investigation accuracy, cleaned large datasets, and codified emerging fraud patterns into team SOPs.</li>
+          <h3 class="roles__group roles__group--main"><span lang="en">Companies and clients</span><span lang="es">Empresas y clientes</span></h3>
+          <article class="role" id="lseg">
+            <header class="role__head">
+              <h4>LSEG (London Stock Exchange Group)</h4>
+              <p class="role__title">Factor Analyst / Financial Data Analyst</p>
+              <p class="role__when"><span lang="en">Aug 2023 to today</span><span lang="es">Ago 2023 a hoy</span><br>Costa Rica</p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="fde agents"><span lang="en">Led AI integration for the department: raised adoption of AI and standardised development tools <strong>from 10% to 90% in under a month</strong> through proofs of concept, licence allocation and stakeholder alignment.</span><span lang="es">Lideré la integración de IA en el departamento: llevé la adopción de IA y de herramientas de desarrollo estándar <strong>del 10% al 90% en menos de un mes</strong> con pruebas de concepto, asignación de licencias y alineación con las partes interesadas.</span></li>
+              <li data-fit="agents financial"><span lang="en">Built a <strong>retrieval-augmented generation (RAG)</strong> pipeline over the <strong>Worldscope Fundamentals</strong> definitions guide, so an AI agent grounds its calculations in documented, deterministic field definitions instead of the model's memory.</span><span lang="es">Construí un pipeline de <strong>generación aumentada por recuperación (RAG)</strong> sobre la guía de definiciones de <strong>Worldscope Fundamentals</strong>, para que un agente de IA base sus cálculos en definiciones documentadas y deterministas, no en la memoria del modelo.</span></li>
+              <li data-fit="analytics financial fde"><span lang="en">Led a department-wide automation initiative with <strong>6 analysts across the U.S. and Costa Rica</strong>, standardising data validation, cleansing and processing for equity indices of <strong>500 to 10,000+ securities</strong>.</span><span lang="es">Lideré una iniciativa departamental de automatización con <strong>6 analistas en Estados Unidos y Costa Rica</strong>, estandarizando la validación, limpieza y procesamiento de datos para índices de <strong>500 a más de 10,000 valores</strong>.</span></li>
+              <li data-fit="analytics financial"><span lang="en">Engineered parameterised <strong>T-SQL automation</strong> for validation and index review, cutting query and batch runtimes by <strong>about 75% (from ~40 to ~10 minutes)</strong> with indexing strategies, CTEs and temp tables.</span><span lang="es">Construí <strong>automatización parametrizada en T-SQL</strong> para validación y revisión de índices, y reduje los tiempos de consulta y de lote <strong>cerca de 75% (de ~40 a ~10 minutos)</strong> con indexación, CTE y tablas temporales.</span></li>
+              <li data-fit="financial"><span lang="en">Completed <strong>100% of the J.P. Morgan AWD index review (1,904+ securities) in under two weeks</strong> with zero controllable defects.</span><span lang="es">Completé el <strong>100% de la revisión del índice J.P. Morgan AWD (más de 1,904 valores) en menos de dos semanas</strong>, con cero defectos controlables.</span></li>
+              <li data-fit="financial"><span lang="en">Final data-quality authority and audit liaison for index releases, sustaining <strong>0% controllable errors all year</strong>. Diagnose missing <strong>FTSE Russell</strong> factor values and validate Worldscope data with T-SQL and <strong>Hampel outlier detection</strong>.</span><span lang="es">Autoridad final de calidad de datos y enlace de auditoría para lanzamientos de índices, con <strong>0% de errores controlables todo el año</strong>. Diagnostico valores de factores faltantes de <strong>FTSE Russell</strong> y valido datos de Worldscope con T-SQL y <strong>detección de atípicos Hampel</strong>.</span></li>
+              <li data-fit="analytics"><span lang="en">Provide on-call production support for deployed SQL functions and train new hires on T-SQL, Git and GitHub Copilot.</span><span lang="es">Doy soporte en producción a las funciones SQL desplegadas y capacito a nuevos ingresos en T-SQL, Git y GitHub Copilot.</span></li>
+            </ul>
+          </article>
+          <article class="role" id="contract">
+            <header class="role__head">
+              <h4><span lang="en">Contract Data Analyst</span><span lang="es">Analista de datos por contrato</span></h4>
+              <p class="role__title"><span lang="en">Self-employed, client under NDA</span><span lang="es">Independiente, cliente bajo NDA</span></p>
+              <p class="role__when"><span lang="en">Sep 2025 to Sep 2026</span><span lang="es">Sep 2025 a sep 2026</span><br><span lang="en">U.S. and European operations, remote</span><span lang="es">Operaciones en EE. UU. y Europa, remoto</span></p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="analytics"><span lang="en">Delivered automated inventory reporting for a <strong>confidential technology client’s networking rack builds</strong> across U.S. and European sites with PLX scripts, Apps Script automations and validated Google Sheets models.</span><span lang="es">Entregué reportes automatizados de inventario para <strong>racks de red de un cliente tecnológico confidencial</strong> en sitios de Estados Unidos y Europa con scripts PLX, automatizaciones en Apps Script y modelos validados en Google Sheets.</span></li>
+              <li data-fit="analytics fde"><span lang="en">Forecast material shortages from supplier lead times, recommended mitigations, and coordinated inventory moves and escalations between sites.</span><span lang="es">Pronostiqué faltantes de material a partir de los tiempos de entrega, recomendé mitigaciones y coordiné traslados de inventario y escalamientos entre sitios.</span></li>
+            </ul>
+          </article>
+          <article class="role" id="amazon">
+            <header class="role__head">
+              <h4>Amazon</h4>
+              <p class="role__title"><span lang="en">Data Risk Management Coordinator, promoted from Data Investigation Specialist I in May 2021</span><span lang="es">Data Risk Management Coordinator, ascendido desde Data Investigation Specialist I en mayo de 2021</span></p>
+              <p class="role__when"><span lang="en">Aug 2020 to Aug 2023</span><span lang="es">Ago 2020 a ago 2023</span><br>Costa Rica</p>
+            </header>
+            <ul class="role__list">
+              <li data-fit="analytics"><span lang="en">Investigated Kindle Direct Publishing content in English, Spanish and Portuguese for fraud, frequently beating productivity targets by <strong>14% or more</strong> with a <strong>0% defect rate over the final 12 months</strong>.</span><span lang="es">Investigué fraude en contenido de Kindle Direct Publishing en inglés, español y portugués, superando con frecuencia las metas de productividad en <strong>14% o más</strong> y con <strong>0% de defectos en los últimos 12 meses</strong>.</span></li>
+              <li data-fit="analytics"><span lang="en">Maintained and refined the MySQL queries and master trackers behind data-integrity and fraud investigations.</span><span lang="es">Mantuve y mejoré las consultas MySQL y los registros maestros que sostenían las investigaciones de fraude e integridad de datos.</span></li>
+              <li data-fit="analytics fde"><span lang="en">Built <strong>Excel VBA macros</strong> that improved decision accuracy, cleaned investigation data and turned emerging fraud patterns into standard operating procedures.</span><span lang="es">Desarrollé <strong>macros en Excel VBA</strong> que mejoraron la precisión de las decisiones, limpié datos de investigación y convertí patrones de fraude emergentes en procedimientos del equipo.</span></li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Featured Projects -->
-    <section id="projects" class="section reveal">
+    <section class="work" id="work">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow" data-en="AI, Engineering &amp; Analytics Showcase" data-es="Portafolio de IA y tecnología">AI, Engineering &amp; Analytics Showcase</span>
-            <h2 data-en="Featured Projects" data-es="Proyectos Destacados">Featured Projects</h2>
-            <p class="section-sub" data-en="AI products in production, multi-agent delivery, privacy-first and local AI, plus the data engineering underneath." data-es="Productos de IA en producción, entrega multiagente, IA local y con privacidad por diseño, y la ingeniería de datos debajo.">AI products in production, multi-agent delivery, privacy-first and local AI, plus the data engineering underneath.</p>
+        <div class="head" data-reveal><h2><span lang="en">Selected work</span><span lang="es">Proyectos seleccionados</span></h2></div>
+
+        <article class="case" data-reveal>
+          <div class="case__copy">
+            <h3>Alza Sales</h3>
+            <p class="case__kind"><span lang="en">Commerce platform for small businesses in Venezuela and Costa Rica</span><span lang="es">Plataforma de comercio para pequeños negocios en Venezuela y Costa Rica</span></p>
+            <p><span lang="en">A seller workspace, a CRM, single sign-on, public storefronts with SINPE payment-proof and card checkout, WhatsApp notifications and native apps. A team of AI agents builds and audits; nothing reaches production without passing the tests, or without the founders' approval when it touches the brand, secrets or data.</span><span lang="es">Espacio del vendedor, CRM, inicio de sesión único, tiendas públicas con comprobante SINPE y tarjeta, avisos por WhatsApp y apps nativas. Un equipo de agentes de IA construye y audita; nada llega a producción sin pasar las pruebas, ni sin la aprobación de los fundadores cuando toca la marca, los secretos o los datos.</span></p>
+            <p class="case__stack">TypeScript, Cloudflare Workers, D1, Durable Objects, React Native, WhatsApp Business API, ONVO, Stripe</p>
+            <p class="links"><a class="link" href="https://alzasales.com" target="_blank" rel="noopener">alzasales.com<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a><button type="button" class="link" data-copy><span lang="en">Ask for a walkthrough</span><span lang="es">Pedir una demostración</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3"/></svg></button></p>
           </div>
-        </div>
+          <div class="case__shots case__shots--wide">
+            <img class="window" src="/img/alza-dash.webp" width="1280" height="800" loading="lazy" alt="Alza Dash, the seller workspace" data-alt-en="Alza Dash, the seller workspace" data-alt-es="Alza Dash, el espacio del vendedor">
+            <img class="phone" src="/img/alza-app-productos.webp" width="560" height="1217" loading="lazy" alt="Alza iPhone app, product list" data-alt-en="Alza iPhone app, product list" data-alt-es="App de Alza para iPhone, lista de productos">
+          </div>
+        </article>
 
-        <div class="projects-grid">
-          <!-- Flagship: Alza Sales -->
-          <article class="project-card flagship">
-            <div>
-              <div class="project-head">
-                <span class="project-type" data-en="Flagship · Co-Founded · In Production" data-es="Proyecto insignia · Cofundado · En producción">Flagship · Co-Founded · In Production</span>
-                <span class="company-tag" data-en="Live in Venezuela &amp; Costa Rica" data-es="En vivo en Venezuela y Costa Rica">Live in Venezuela &amp; Costa Rica</span>
-              </div>
-              <h3 class="mt-xs" data-en="Alza Sales — Commerce Ecosystem Built by a Multi-Agent AI Team" data-es="Alza Sales — Ecosistema de comercio construido por un equipo multiagente de IA">Alza Sales — Commerce Ecosystem Built by a Multi-Agent AI Team</h3>
-              <p class="project-desc mt-xs" data-en="A platform for small businesses in Venezuela and Costa Rica: a seller workspace, a CRM, single sign-on, public storefronts with SINPE payment-proof and card checkout, WhatsApp notifications and native iOS and Android apps. I co-founded it with non-technical partners and lead the technology: their reviews become written specs, a team of AI agents builds and audits, and nothing reaches production without passing the tests and, for brand, secrets and data changes, the founders' approval." data-es="Una plataforma para pequeños negocios en Venezuela y Costa Rica: espacio del vendedor, CRM, inicio de sesión único, tiendas públicas con comprobante SINPE y pago con tarjeta, avisos por WhatsApp y apps nativas para iOS y Android. La cofundé con socios no técnicos y lidero la tecnología: sus revisiones se convierten en especificaciones escritas, un equipo de agentes de IA construye y audita, y nada llega a producción sin pasar las pruebas y, para marca, secretos y cambios de datos, sin la aprobación de los fundadores.">
-                A platform for small businesses in Venezuela and Costa Rica: a seller workspace, a CRM, single sign-on, public storefronts with SINPE payment-proof and card checkout, WhatsApp notifications and native iOS and Android apps. I co-founded it with non-technical partners and lead the technology: their reviews become written specs, a team of AI agents builds and audits, and nothing reaches production without passing the tests and, for brand, secrets and data changes, the founders' approval.
-              </p>
+        <article class="case case--flip" data-reveal>
+          <div class="case__copy">
+            <h3>Job Hunt OS</h3>
+            <p class="case__kind"><span lang="en">AI job search on the web and iPhone</span><span lang="es">Búsqueda de empleo con IA, en la web y en iPhone</span></p>
+            <p><span lang="en">It reads company career pages every hour, explains how well each posting matches and tailors the CV without inventing anything: your own words, with every inferred skill marked for review.</span><span lang="es">Lee cada hora las páginas de empleo de las empresas, explica qué tanto encaja cada vacante y adapta el CV sin inventar nada: tus propias palabras, con cada habilidad inferida marcada para revisar.</span></p>
+            <p class="case__stack">TypeScript, Hono, Workers AI, Durable Objects, Python, GitHub Actions, Capacitor</p>
+            <p class="links"><a class="link" href="https://jobhuntos.app" target="_blank" rel="noopener">jobhuntos.app<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a><a class="link" href="https://apps.apple.com/cr/app/job-hunt-os/id6840204004" target="_blank" rel="noopener">App Store<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a><a class="link" href="https://github.com/riru18/job-radar-template" target="_blank" rel="noopener"><span lang="en">Open-source template</span><span lang="es">Plantilla de código abierto</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </div>
+          <div class="case__shots case__shots--phones">
+            <img class="phone" src="/img/jho-hoy.webp" width="560" height="1120" loading="lazy" alt="Job Hunt OS, today&#39;s openings" data-alt-en="Job Hunt OS, today&#39;s openings" data-alt-es="Job Hunt OS, vacantes de hoy">
+            <img class="phone" src="/img/jho-puntaje.webp" width="560" height="1120" loading="lazy" alt="Job Hunt OS, match score explained" data-alt-en="Job Hunt OS, match score explained" data-alt-es="Job Hunt OS, puntaje de compatibilidad explicado">
+            <img class="phone" src="/img/jho-cv.webp" width="560" height="1120" loading="lazy" alt="Job Hunt OS, CV tailored to a posting" data-alt-en="Job Hunt OS, CV tailored to a posting" data-alt-es="Job Hunt OS, CV adaptado a una vacante">
+          </div>
+        </article>
 
-              <div class="tag-list mt-sm">
-                <span class="tag highlight">Claude Code (orchestrator)</span>
-                <span class="tag highlight">Multi-Agent Kanban</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Cloudflare Workers · D1 · Durable Objects</span>
-                <span class="tag">React Native / Expo</span>
-                <span class="tag">WhatsApp Business API</span>
-                <span class="tag">ONVO · Stripe</span>
-                <span class="tag">Odoo ERP</span>
-              </div>
+        <article class="case case--clinic" data-reveal>
+          <div class="case__copy">
+            <h3>CardioReport</h3>
+            <p class="case__kind"><span lang="en">Clinical reports drafted on a local server</span><span lang="es">Informes clínicos redactados en un servidor local</span></p>
+            <p><span lang="en">For a cardiologist at a Costa Rican public hospital. No outside service sees patient data, and generated text is checked against the structured record before anyone signs it. Confidential project, in development.</span><span lang="es">Para un cardiólogo de un hospital público de Costa Rica. Ningún servicio externo ve datos de pacientes, y el texto generado se contrasta con el registro estructurado antes de que alguien lo firme. Proyecto confidencial, en desarrollo.</span></p>
+            <p class="case__stack">Next.js, Supabase, PostgreSQL RLS, <span lang="en">local LLMs, Law 8968</span><span lang="es">LLM locales, Ley 8968</span></p>
+          </div>
+          <div class="local">
+            <p><span lang="en">How a report is made</span><span lang="es">Cómo se hace un informe</span></p>
+            <ol>
+              <li><b><span lang="en">Structured intake</span><span lang="es">Registro estructurado</span></b><span><span lang="en">Replaces the paper form.</span><span lang="es">Reemplaza el papel.</span></span></li>
+              <li><b><span lang="en">De-identification</span><span lang="es">Desidentificación</span></b><span><span lang="en">Before every model call.</span><span lang="es">Antes de cada llamada al modelo.</span></span></li>
+              <li><b><span lang="en">Local model</span><span lang="es">Modelo local</span></b><span><span lang="en">Drafts the report on our own GPU.</span><span lang="es">Redacta el informe en una GPU propia.</span></span></li>
+              <li><b><span lang="en">Claim checker</span><span lang="es">Verificador</span></b><span><span lang="en">Compares the text with the record.</span><span lang="es">Contrasta el texto con el registro.</span></span></li>
+              <li><b><span lang="en">Physician signs</span><span lang="es">El médico firma</span></b><span><span lang="en">Then the registry fills itself.</span><span lang="es">Y la base de datos se llena sola.</span></span></li>
+            </ol>
+          </div>
+        </article>
 
-              <div class="project-links mt-md">
-                <a class="link-pill" href="https://alzasales.com" target="_blank" rel="noopener noreferrer">
-                  <span>alzasales.com</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-                </a>
-                <button type="button" class="link-pill" data-copy-email>
-                <span data-en="Ask for a live walkthrough" data-es="Pedir demo en vivo">Ask for a live walkthrough</span>
-              </button>
-              </div>
-            </div>
-
-            <div class="arch-box">
-              <div class="arch-title" data-en="How it is built" data-es="Cómo está construido">How it is built</div>
-              <ul class="arch-list">
-                <li data-en="<strong>5 products + 2 native apps</strong> shipped in under four weeks." data-es="<strong>5 productos + 2 apps nativas</strong> entregados en menos de cuatro semanas."><strong>5 products + 2 native apps</strong> shipped in under four weeks.</li>
-                <li data-en="<strong>Agent team:</strong> developers, code auditors and UX auditors, one written brief per task, isolated Git worktrees." data-es="<strong>Equipo de agentes:</strong> desarrolladores, auditores de código y de UX, un brief escrito por tarea, worktrees de Git aislados."><strong>Agent team:</strong> developers, code auditors and UX auditors, one written brief per task, isolated Git worktrees.</li>
-                <li data-en="<strong>Model routing:</strong> Claude, GPT, DeepSeek, Amazon and a local model by difficulty, cost and data sensitivity." data-es="<strong>Enrutamiento de modelos:</strong> Claude, GPT, DeepSeek, Amazon y un modelo local según dificultad, costo y sensibilidad."><strong>Model routing:</strong> Claude, GPT, DeepSeek, Amazon and a local model by difficulty, cost and data sensitivity.</li>
-                <li data-en="<strong>1,100+ commits, 46 sprints, 1,800+ tests</strong> gating every deploy." data-es="<strong>Más de 1.100 commits, 46 sprints y 1.800 pruebas</strong> antes de cada despliegue."><strong>1,100+ commits, 46 sprints, 1,800+ tests</strong> gating every deploy.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type cyan" data-en="Clinical AI · Regulated Data" data-es="IA clínica · Datos regulados">Clinical AI · Regulated Data</span>
-            </div>
-            <h3 data-en="CardioReport — Privacy-First Clinical Report Automation" data-es="CardioReport — Automatización de informes clínicos con privacidad por diseño">CardioReport — Privacy-First Clinical Report Automation</h3>
-            <p class="project-desc" data-en="For a cardiologist at a Costa Rican public hospital: structured intake, a guided report generator and a registry that fills itself, replacing paper, free-form writing and Excel re-entry. Every model runs on a local GPU server, a de-identification layer sits in front of each call, and a claim checker verifies generated text against the structured record before the physician signs." data-es="Para un cardiólogo de un hospital público de Costa Rica: registro estructurado, generador guiado de informes y una base de datos que se llena sola, en lugar de papel, redacción libre y recaptura en Excel. Todos los modelos corren en un servidor GPU local, una capa de desidentificación va antes de cada llamada y un verificador contrasta el texto generado con el registro estructurado antes de que el médico firme.">
-              For a cardiologist at a Costa Rican public hospital: structured intake, a guided report generator and a registry that fills itself, replacing paper, free-form writing and Excel re-entry. Every model runs on a local GPU server, a de-identification layer sits in front of each call, and a claim checker verifies generated text against the structured record before the physician signs.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">Local LLMs</span>
-              <span class="tag highlight">De-identification</span>
-              <span class="tag">Next.js</span>
-              <span class="tag">Supabase / PostgreSQL RLS</span>
-              <span class="tag">Hash-chained audit ledger</span>
-              <span class="tag">Law 8968</span>
-            </div>
-            <div class="project-links">
-              <span class="tag" data-en="Confidential · Clinical" data-es="Confidencial · Clínico">Confidential · Clinical</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type" data-en="AI Product · Web, Android &amp; iPhone" data-es="Producto de IA · Web, Android y iPhone">AI Product · Web, Android &amp; iPhone</span>
-            </div>
-            <h3 data-en="Job Hunt OS — AI Job-Search Platform" data-es="Job Hunt OS — Plataforma de búsqueda de empleo con IA">Job Hunt OS — AI Job-Search Platform</h3>
-            <p class="project-desc" data-en="Built from a written spec through 14 phases with AI coding agents: hourly fetchers over company career pages and seven applicant-tracking systems, an explainable match score with embeddings, a CV tailored to each posting that reuses your own bullets and flags any inferred skill, human-in-the-loop email triage, subscriptions, and apps submitted to Google Play and the App Store. The whole product's AI runs under a hard budget of about USD 3 a month." data-es="Construido desde una especificación escrita en 14 fases con agentes de IA: búsqueda cada hora en páginas de empleo y siete sistemas ATS, puntaje de compatibilidad explicable con embeddings, un CV adaptado a cada vacante que reutiliza tus propios logros y marca toda habilidad inferida, triaje de correos con humano en el ciclo, suscripciones y apps enviadas a Google Play y App Store. Toda la IA del producto opera con un tope de unos 3 dólares al mes.">
-              Built from a written spec through 14 phases with AI coding agents: hourly fetchers over company career pages and seven applicant-tracking systems, an explainable match score with embeddings, a CV tailored to each posting that reuses your own bullets and flags any inferred skill, human-in-the-loop email triage, subscriptions, and apps submitted to Google Play and the App Store. The whole product's AI runs under a hard budget of about USD 3 a month.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">Workers AI (embeddings + LLM)</span>
-              <span class="tag highlight">Python on GitHub Actions</span>
-              <span class="tag">TypeScript · Hono</span>
-              <span class="tag">Durable Objects (per-user SQLite)</span>
-              <span class="tag">Capacitor iOS / Android</span>
-              <span class="tag">430+ tests</span>
-            </div>
-            <div class="project-links">
-              <a class="link-pill" href="https://jobhuntos.app" target="_blank" rel="noopener noreferrer">
-                <span data-en="jobhuntos.app" data-es="jobhuntos.app">jobhuntos.app</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-              <a class="link-pill" href="https://github.com/riru18/job-radar-template" target="_blank" rel="noopener noreferrer">
-                <span data-en="Open-source scraper template" data-es="Plantilla open-source del radar">Open-source scraper template</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type amber" data-en="Grounded AI Agent · LSEG" data-es="Agente de IA con fuentes · LSEG">Grounded AI Agent · LSEG</span>
-            </div>
-            <h3 data-en="Worldscope Fundamentals RAG Agent" data-es="Agente RAG sobre Worldscope Fundamentals">Worldscope Fundamentals RAG Agent</h3>
-            <p class="project-desc" data-en="A retrieval-augmented generation pipeline over the Worldscope Fundamentals definitions guide (PDF): the AI agent retrieves the documented, deterministic field definitions before calculating, so its numbers come from the source and not from the model's memory." data-es="Un pipeline de generación aumentada por recuperación sobre la guía de definiciones de Worldscope Fundamentals (PDF): el agente de IA recupera las definiciones documentadas y deterministas antes de calcular, así sus cifras salen de la fuente y no de la memoria del modelo.">
-              A retrieval-augmented generation pipeline over the Worldscope Fundamentals definitions guide (PDF): the AI agent retrieves the documented, deterministic field definitions before calculating, so its numbers come from the source and not from the model's memory.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">RAG</span>
-              <span class="tag highlight">PDF ingestion</span>
-              <span class="tag">AI Agents</span>
-              <span class="tag">Worldscope</span>
-              <span class="tag">Financial data</span>
-            </div>
-            <div class="project-links">
-              <span class="tag" data-en="Enterprise · Proprietary" data-es="Empresarial · Propietario">Enterprise · Proprietary</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type cyan" data-en="Local AI · Self-Hosted" data-es="IA local · Autoalojada">Local AI · Self-Hosted</span>
-            </div>
-            <h3 data-en="Local LLM Lab &amp; AI Usage Dashboard" data-es="Laboratorio de LLM locales y panel de uso de IA">Local LLM Lab &amp; AI Usage Dashboard</h3>
-            <p class="project-desc" data-en="Open-weight LLMs on my own multi-GPU workstation (llama.cpp, GGUF) behind an OpenAI-compatible endpoint, benchmarked for latency and context and assigned the work that must stay private or cost nothing. A Cloudflare dashboard records hourly plan consumption across three AI providers to decide which model gets which task." data-es="LLM de pesos abiertos en mi propia estación multi-GPU (llama.cpp, GGUF) detrás de un endpoint compatible con OpenAI, medidos en latencia y contexto y asignados al trabajo que debe quedarse privado o no costar nada. Un panel en Cloudflare registra cada hora el consumo de planes de tres proveedores de IA para decidir qué modelo recibe cada tarea.">
-              Open-weight LLMs on my own multi-GPU workstation (llama.cpp, GGUF) behind an OpenAI-compatible endpoint, benchmarked for latency and context and assigned the work that must stay private or cost nothing. A Cloudflare dashboard records hourly plan consumption across three AI providers to decide which model gets which task.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">llama.cpp · GGUF</span>
-              <span class="tag highlight">OpenAI-compatible API</span>
-              <span class="tag">Model routing</span>
-              <span class="tag">Cloudflare Workers + D1</span>
-              <span class="tag">Capacity planning</span>
-            </div>
-            <div class="project-links">
-              <span class="tag" data-en="Personal infrastructure" data-es="Infraestructura personal">Personal infrastructure</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type amber" data-en="AI Data Extraction · Alza" data-es="Extracción de datos con IA · Alza">AI Data Extraction · Alza</span>
-            </div>
-            <h3 data-en="AI Catalogue Extractor" data-es="Extractor de catálogos con IA">AI Catalogue Extractor</h3>
-            <p class="project-desc" data-en="An internal tool that turns a business's catalogue, whether a PDF, spreadsheet, photos or an exported website, into structured, searchable product data with one photo per SKU, ready to load into a store or a marketplace. Spreadsheets are copied without AI; only unstructured sources go to the model." data-es="Una herramienta interna que convierte el catálogo de un negocio, sea PDF, hoja de cálculo, fotos o un sitio exportado, en datos de productos estructurados y buscables con una foto por SKU, listos para una tienda o un marketplace. Las hojas de cálculo se copian sin IA; solo las fuentes no estructuradas pasan por el modelo.">
-              An internal tool that turns a business's catalogue, whether a PDF, spreadsheet, photos or an exported website, into structured, searchable product data with one photo per SKU, ready to load into a store or a marketplace. Spreadsheets are copied without AI; only unstructured sources go to the model.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">LLM extraction</span>
-              <span class="tag highlight">Document parsing</span>
-              <span class="tag">Cloudflare Workers</span>
-              <span class="tag">MercadoLibre API</span>
-              <span class="tag">XLSX / PDF / ZIP output</span>
-            </div>
-            <div class="project-links">
-              <span class="tag" data-en="Internal · Alza" data-es="Interno · Alza">Internal · Alza</span>
-            </div>
-          </article>
-
-          <!-- Career-Page Monitoring Pipeline -->
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type cyan" data-en="Automation Pipeline · Open Source" data-es="Pipeline de Automatización · Open Source">Automation Pipeline · Open Source</span>
-            </div>
-            <h3>Career-Page Monitoring Pipeline</h3>
-            <p class="project-desc" data-en="Scheduled serverless pipeline on GitHub Actions that queries company ATS endpoints (Workday, Greenhouse, Lever, SmartRecruiters, and more) and pushes instant filtered alerts to Telegram — removing dependency on noisy job boards." data-es="Pipeline programado en GitHub Actions que consulta directamente portales ATS (Workday, Greenhouse, Lever, SmartRecruiters, etc.) y envía alertas filtradas al instante por Telegram, eliminando la dependencia de bolsas de empleo lentas.">
-              Scheduled serverless pipeline on GitHub Actions that queries company ATS endpoints (Workday, Greenhouse, Lever, SmartRecruiters, and more) and pushes instant filtered alerts to Telegram — removing dependency on noisy job boards.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">Python</span>
-              <span class="tag">GitHub Actions</span>
-              <span class="tag">Telegram Bot API</span>
-              <span class="tag">ATS REST APIs</span>
-            </div>
-            <div class="project-links">
-              <a class="link-pill" href="https://github.com/riru18/job-radar-template" target="_blank" rel="noopener noreferrer">
-                <span>GitHub Repository</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Machine Learning Benchmark -->
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type amber" data-en="Data Science &amp; ML · TEC Costa Rica" data-es="Ciencia de Datos y ML · TEC Costa Rica">Data Science &amp; ML · TEC Costa Rica</span>
-            </div>
-            <h3>ML Classification Algorithm Benchmark</h3>
-            <p class="project-desc" data-en="End-to-end comparative evaluation of six supervised classification algorithms following disciplined preprocessing: statistical imputation, Min–Max feature scaling, label/one-hot encoding, and rigorous model comparison on Precision, Recall, F1-score, and ROC-AUC." data-es="Evaluación comparativa completa de seis algoritmos supervisados de clasificación tras un preprocesamiento riguroso: imputación estadística, escalado Min–Max, codificación categórica y evaluación mediante Precision, Recall, F1 y ROC-AUC.">
-              End-to-end comparative evaluation of six supervised classification algorithms following disciplined preprocessing: statistical imputation, Min–Max feature scaling, label/one-hot encoding, and rigorous model comparison on Precision, Recall, F1-score, and ROC-AUC.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">Python</span>
-              <span class="tag highlight">Pandas &amp; Polars</span>
-              <span class="tag">scikit-learn</span>
-              <span class="tag">ROC-AUC / F1</span>
-            </div>
-            <div class="project-links">
-              <a class="link-pill" href="https://github.com/riru18/Aprendizaje_Automatico_Repo" target="_blank" rel="noopener noreferrer">
-                <span>GitHub Repository</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- CourierFlash 3NF DB -->
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type" data-en="Database Engineering · SQL Server" data-es="Ingeniería de Datos · SQL Server">Database Engineering · SQL Server</span>
-            </div>
-            <h3>CourierFlash 3NF Relational Database</h3>
-            <p class="project-desc" data-en="Designed and implemented a fully normalized 3NF courier-management relational database from a crow's-foot ER model, complete with transactional stored procedures, custom functions, integrity validation queries, and ~300 rows of realistic test data." data-es="Diseño e implementación completa de una base de datos relacional en 3FN para gestión de mensajería a partir de modelo ER, incluyendo procedimientos almacenados transaccionales, funciones, consultas de validación y ~300 registros de prueba.">
-              Designed and implemented a fully normalized 3NF courier-management relational database from a crow's-foot ER model, complete with transactional stored procedures, custom functions, integrity validation queries, and ~300 rows of realistic test data.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">T-SQL / SQL Server</span>
-              <span class="tag">3NF Modeling</span>
-              <span class="tag">Stored Procedures</span>
-              <span class="tag">Data Integrity</span>
-            </div>
-            <div class="project-links">
-              <a class="link-pill" href="https://github.com/riru18/UNED_BD_II_2025" target="_blank" rel="noopener noreferrer">
-                <span>GitHub Repository</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Performance & QA Practice -->
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-type cyan" data-en="Enterprise Data Engineering · LSEG" data-es="Ingeniería de Datos · LSEG">Enterprise Data Engineering · LSEG</span>
-            </div>
-            <h3 data-en="Parameterized Index Validation Framework" data-es="Framework Parametrizado de Validación de Índices">Parameterized Index Validation Framework</h3>
-            <p class="project-desc" data-en="Architected reusable SQL Server validation workflows for global equity index rebalances (500–10,000+ securities), combining Hampel statistical outlier detection, CTE optimization, and automated audit-trail checks — slashing batch execution from ~40 to ~10 minutes." data-es="Diseñé flujos reutilizables en SQL Server para rebalanceos de índices bursátiles (500–10,000+ valores), combinando detección estadística de atípicos Hampel, optimización de CTEs y controles de auditoría — bajando la ejecución de ~40 a ~10 minutos.">
-              Architected reusable SQL Server validation workflows for global equity index rebalances (500–10,000+ securities), combining Hampel statistical outlier detection, CTE optimization, and automated audit-trail checks — slashing batch execution from ~40 to ~10 minutes.
-            </p>
-            <div class="tag-list">
-              <span class="tag highlight">T-SQL Optimization</span>
-              <span class="tag">Hampel Outlier Detection</span>
-              <span class="tag">FTSE Russell / Worldscope</span>
-              <span class="tag">Audit QA</span>
-            </div>
-            <div class="project-links">
-              <span class="tag" data-en="Enterprise · Proprietary" data-es="Empresarial · Propietario">Enterprise · Proprietary</span>
-            </div>
-          </article>
-        </div>
-
-        <details class="more-repos">
-          <summary data-en="Additional curated public repositories on GitHub" data-es="Otros repositorios públicos seleccionados en GitHub">Additional curated public repositories on GitHub</summary>
-          <div id="extra-repos-grid" class="repo-mini-grid"></div>
-        </details>
+        <h3 class="ledger__title" data-reveal><span lang="en">More work and public code</span><span lang="es">Más proyectos y código público</span></h3>
+        <ul class="ledger">
+          <li>
+            <h4><span lang="en">Worldscope RAG agent</span><span lang="es">Agente RAG sobre Worldscope</span></h4>
+            <p><span lang="en">Retrieves the documented field definitions from the Worldscope Fundamentals guide before calculating, so its numbers come from the source.</span><span lang="es">Recupera las definiciones documentadas de la guía de Worldscope Fundamentals antes de calcular, así sus cifras salen de la fuente.</span><small><span lang="en">RAG, PDF ingestion, AI agents</span><span lang="es">RAG, ingesta de PDF, agentes de IA</span></small></p>
+            <p class="ledger__where">LSEG, <span lang="en">private</span><span lang="es">privado</span></p>
+          </li>
+          <li>
+            <h4><span lang="en">Index validation framework</span><span lang="es">Framework de validación de índices</span></h4>
+            <p><span lang="en">Reusable SQL Server workflows for global index rebalances, with outlier detection and audit-trail checks.</span><span lang="es">Flujos reutilizables en SQL Server para rebalanceos de índices globales, con detección de atípicos y controles de auditoría.</span><small><span lang="en">T-SQL, Hampel, CTEs</span><span lang="es">T-SQL, Hampel, CTE</span></small></p>
+            <p class="ledger__where">LSEG, <span lang="en">private</span><span lang="es">privado</span></p>
+          </li>
+          <li>
+            <h4><span lang="en">AI catalogue extractor</span><span lang="es">Extractor de catálogos con IA</span></h4>
+            <p><span lang="en">Turns a PDF, spreadsheet, photos or exported website into structured products with one photo per SKU. Spreadsheets are copied without AI; only unstructured sources go to the model.</span><span lang="es">Convierte un PDF, hoja de cálculo, fotos o sitio exportado en productos estructurados con una foto por SKU. Las hojas de cálculo se copian sin IA; solo lo no estructurado pasa por el modelo.</span><small><span lang="en">LLM extraction, Workers, MercadoLibre API</span><span lang="es">Extracción con LLM, Workers, API de MercadoLibre</span></small></p>
+            <p class="ledger__where">Alza, <span lang="en">private</span><span lang="es">privado</span></p>
+          </li>
+          <li>
+            <h4><span lang="en">Career-page monitor</span><span lang="es">Monitor de páginas de empleo</span></h4>
+            <p><span lang="en">Scheduled pipeline that queries company ATS endpoints (Workday, Greenhouse, Lever, SmartRecruiters) and sends filtered alerts to Telegram.</span><span lang="es">Pipeline programado que consulta los ATS de las empresas (Workday, Greenhouse, Lever, SmartRecruiters) y envía alertas filtradas a Telegram.</span><small>Python, GitHub Actions</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/job-radar-template" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+          <li>
+            <h4><span lang="en">Classification benchmark</span><span lang="es">Comparación de clasificadores</span></h4>
+            <p><span lang="en">Six supervised algorithms compared end to end on precision, recall, F1 and ROC-AUC after disciplined preprocessing.</span><span lang="es">Seis algoritmos supervisados comparados de principio a fin en precisión, recall, F1 y ROC-AUC tras un preprocesamiento riguroso.</span><small>Python, Pandas, Polars, scikit-learn</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/Aprendizaje_Automatico_Repo" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+          <li>
+            <h4><span lang="en">CourierFlash database</span><span lang="es">Base de datos CourierFlash</span></h4>
+            <p><span lang="en">A 3NF courier-management database from a crow's-foot model, with transactional stored procedures, functions and integrity checks.</span><span lang="es">Base de datos en 3FN para mensajería a partir de un modelo ER, con procedimientos transaccionales, funciones y validaciones de integridad.</span><small>SQL Server, T-SQL</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/UNED_BD_II_2025" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+          <li>
+            <h4><span lang="en">Data science notebooks</span><span lang="es">Notebooks de ciencia de datos</span></h4>
+            <p><span lang="en">Exploratory analysis, statistics and modelling workflows.</span><span lang="es">Análisis exploratorio, estadística y modelado.</span><small>Python, Jupyter</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/Data_Science" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+          <li>
+            <h4><span lang="en">Data structures</span><span lang="es">Estructuras de datos</span></h4>
+            <p><span lang="en">Core data structures and algorithms implemented in Java.</span><span lang="es">Estructuras de datos y algoritmos fundamentales implementados en Java.</span><small>Java</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/Estructura_Datos_UNED" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+          <li>
+            <h4><span lang="en">Relational design</span><span lang="es">Diseño relacional</span></h4>
+            <p><span lang="en">Schema design, normalisation and SQL query exercises.</span><span lang="es">Diseño de esquemas, normalización y consultas SQL.</span><small>SQL</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/RelationalDB" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+          <li>
+            <h4><span lang="en">SQL workbook</span><span lang="es">Cuaderno de SQL</span></h4>
+            <p><span lang="en">An interactive SQL reference with query demonstrations.</span><span lang="es">Una guía interactiva de SQL con demostraciones de consultas.</span><small>SQL, web</small></p>
+            <p class="ledger__where"><a class="link" href="https://github.com/riru18/sql-demo-book-2" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Technical Skills & Languages -->
-    <section id="skills" class="section reveal">
+    <section class="skills" id="skills">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow" data-en="Core Stack" data-es="Stack Técnico">Core Stack</span>
-            <h2 data-en="Skills &amp; Languages" data-es="Habilidades e Idiomas">Skills &amp; Languages</h2>
-          </div>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h3>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-              <span data-en="SQL &amp; Data Engineering" data-es="SQL e Ingeniería de Datos">SQL &amp; Data Engineering</span>
-            </h3>
-            <div class="tag-list">
-              <span class="tag highlight">T-SQL</span>
-              <span class="tag highlight">SQL Server</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">GoogleSQL</span>
-              <span class="tag">Stored Procedures</span>
-              <span class="tag">Functions &amp; Transactions</span>
-              <span class="tag">CTEs &amp; Indexing</span>
-              <span class="tag">3NF Modeling</span>
-              <span class="tag">PLX</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-              <span data-en="Python, BI &amp; Analytics" data-es="Python, BI y Analítica">Python, BI &amp; Analytics</span>
-            </h3>
-            <div class="tag-list">
-              <span class="tag highlight">Python</span>
-              <span class="tag highlight">Pandas &amp; Polars</span>
-              <span class="tag highlight">Power BI &amp; DAX</span>
-              <span class="tag">Excel (VBA, Power Query)</span>
-              <span class="tag">Google Sheets &amp; Apps Script</span>
-              <span class="tag">Data Quality &amp; QA</span>
-              <span class="tag">Hampel Outlier Detection</span>
-              <span class="tag">ML Classification</span>
-              <span class="tag">Equity Factors</span>
-              <span class="tag">Java (OOP)</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M5 22v-2a7 7 0 0 1 14 0v2"/><path d="M19 8h3M2 8h3M12 11v3"/></svg>
-              <span data-en="Applied AI &amp; Agents" data-es="IA aplicada y agentes">Applied AI &amp; Agents</span>
-            </h3>
-            <div class="tag-list">
-              <span class="tag highlight">Claude &amp; Claude Code</span>
-              <span class="tag highlight">Multi-Agent Orchestration</span>
-              <span class="tag highlight">Spec &amp; Context Engineering</span>
-              <span class="tag">Model Routing (cost / risk)</span>
-              <span class="tag">MCP Connectors</span>
-              <span class="tag">RAG &amp; Document Ingestion</span>
-              <span class="tag">Embeddings &amp; Semantic Matching</span>
-              <span class="tag">Human-in-the-Loop &amp; Guardrails</span>
-              <span class="tag">LLM Evaluation &amp; Review Loops</span>
-              <span class="tag">De-identification</span>
-              <span class="tag">Local LLMs (llama.cpp, GGUF)</span>
-              <span class="tag">GitHub Copilot</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span data-en="Build, Cloud &amp; DevOps" data-es="Desarrollo, nube y DevOps">Build, Cloud &amp; DevOps</span>
-            </h3>
-            <div class="tag-list">
-              <span class="tag highlight">TypeScript</span>
-              <span class="tag highlight">Cloudflare Workers · D1 · Durable Objects</span>
-              <span class="tag">React Native (Expo) &amp; Capacitor</span>
-              <span class="tag">Next.js &amp; Supabase</span>
-              <span class="tag">PostgreSQL &amp; SQLite</span>
-              <span class="tag">REST APIs &amp; Webhooks</span>
-              <span class="tag">GitHub Actions</span>
-              <span class="tag">Git, GitLab &amp; Worktrees</span>
-              <span class="tag">Automated Testing</span>
-              <span class="tag">Linux / WSL2</span>
-              <span class="tag">Google Cloud Foundations</span>
-              <span class="tag">Jira &amp; VS Code</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="lang-card">
-          <div class="lang-item">
-            <div class="lang-head">
-              <strong data-en="Spanish" data-es="Español">Spanish</strong>
-              <span data-en="Native" data-es="Nativo">Native</span>
-            </div>
-            <div class="lang-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Spanish Native"><i class="p100"></i></div>
-          </div>
-          <div class="lang-item">
-            <div class="lang-head">
-              <strong data-en="English" data-es="Inglés">English</strong>
-              <span>C2 Proficient · EF SET</span>
-            </div>
-            <div class="lang-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="English C2"><i class="p95"></i></div>
-          </div>
-          <div class="lang-item">
-            <div class="lang-head">
-              <strong data-en="Portuguese" data-es="Portugués">Portuguese</strong>
-              <span>B1 · McGraw Hill</span>
-            </div>
-            <div class="lang-bar" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" aria-label="Portuguese B1"><i class="p62"></i></div>
+        <div class="head" data-reveal><h2><span lang="en">Skills and education</span><span lang="es">Habilidades y formación</span></h2></div>
+        <dl class="skills__list">
+          <div><dt><span lang="en">Discovery and consulting</span><span lang="es">Descubrimiento y consultoría</span></dt><dd><span lang="en">Stakeholder workshops, process mapping, reframing requests, choosing the intervention, approve/deny decision briefs, success metrics, business cases for non-technical leadership</span><span lang="es">Talleres con las partes interesadas, mapeo de procesos, replantear pedidos, elegir la intervención, resúmenes de decisión, métricas de éxito, casos de negocio para directivos no técnicos</span></dd></div>
+          <div><dt><span lang="en">Applied AI</span><span lang="es">IA aplicada</span></dt><dd><span lang="en">Claude and Claude Code, multi-agent orchestration, spec and context engineering, MCP connectors, model routing by cost and risk, LLM evaluation, human-in-the-loop design, guardrails, de-identification, RAG, embeddings, local inference (llama.cpp, GGUF), GitHub Copilot</span><span lang="es">Claude y Claude Code, orquestación multiagente, ingeniería de especificaciones y contexto, conectores MCP, elección de modelo por costo y riesgo, evaluación de LLM, supervisión humana, guardrails, desidentificación, RAG, embeddings, inferencia local (llama.cpp, GGUF), GitHub Copilot</span></dd></div>
+          <div><dt><span lang="en">Build</span><span lang="es">Desarrollo</span></dt><dd><span lang="en">TypeScript, Python, Java, REST APIs and webhooks, Cloudflare Workers, D1, Durable Objects and Workers AI, Next.js, Supabase, React Native (Expo), Capacitor, GitHub Actions, Git and GitLab, automated testing, Linux and WSL2, Google Cloud foundations, Jira</span><span lang="es">TypeScript, Python, Java, API REST y webhooks, Cloudflare Workers, D1, Durable Objects y Workers AI, Next.js, Supabase, React Native (Expo), Capacitor, GitHub Actions, Git y GitLab, pruebas automáticas, Linux y WSL2, fundamentos de Google Cloud, Jira</span></dd></div>
+          <div><dt><span lang="en">Data</span><span lang="es">Datos</span></dt><dd><span lang="en">T-SQL and SQL Server, MySQL, PostgreSQL, SQLite, GoogleSQL, 3NF modelling, stored procedures, data quality, Hampel outlier detection, index and equity-factor data, fraud and risk investigation, Power BI and DAX, Excel (VBA, Power Query), Apps Script, PLX, Pandas, Polars, ML classification</span><span lang="es">T-SQL y SQL Server, MySQL, PostgreSQL, SQLite, GoogleSQL, modelado en 3FN, procedimientos almacenados, calidad de datos, detección de atípicos Hampel, datos de índices y factores, investigación de fraude y riesgo, Power BI y DAX, Excel (VBA, Power Query), Apps Script, PLX, Pandas, Polars, clasificación con ML</span></dd></div>
+        </dl>
+        <div class="study">
+          <ul class="edu" data-reveal>
+          <li><p class="edu__when"><span lang="en">Expected 2027</span><span lang="es">Previsto 2027</span></p><div><h4>Universidad Estatal a Distancia (UNED)</h4><p><span lang="en">Associate Degree (Diplomado) in Computer Science. Databases, Data Structures, Software Engineering, Statistics, Digital Logic.</span><span lang="es">Diplomado en Ingeniería Informática. Bases de Datos, Estructuras de Datos, Ingeniería de Software, Estadística, Lógica Digital.</span></p></div></li>
+          <li><p class="edu__when">2026</p><div><h4>Google Cloud</h4><p><span lang="en">Cloud Computing Foundations, scholarship awarded in 2026. Certification in progress.</span><span lang="es">Cloud Computing Foundations, beca otorgada en 2026. Certificación en curso.</span></p></div></li>
+          <li><p class="edu__when"><span lang="en">2025 to 2026</span><span lang="es">2025 a 2026</span></p><div><h4>Tecnológico de Costa Rica (TEC)</h4><p><span lang="en">Professional Development Program in Data Science and Machine Learning. Certificates: Mathematics for Data Science (Sep 2025) and Machine Learning for Data Science (Nov 2025).</span><span lang="es">Programa de Ciencia de Datos y Machine Learning. Certificados: Matemática para Ciencia de Datos (sep 2025) y Machine Learning para Ciencia de Datos (nov 2025).</span></p></div></li>
+          <li><p class="edu__when">Jul 2023</p><div><h4>Universidad CENFOTEC</h4><p><span lang="en">Business Analytics Program. Applied statistics, Power BI, SQL and executive reporting.</span><span lang="es">Programa de Analítica de Negocios. Estadística aplicada, Power BI, SQL y reportes ejecutivos.</span></p></div></li>
+          </ul>
+          <div class="langs" data-reveal>
+            <h3><span lang="en">Languages</span><span lang="es">Idiomas</span></h3>
+            <ul>
+          <li><b><span lang="en">Spanish</span><span lang="es">Español</span></b><i style="--n:7" aria-hidden="true"></i><span><span lang="en">Native</span><span lang="es">Nativo</span></span></li>
+          <li><b><span lang="en">English</span><span lang="es">Inglés</span></b><i style="--n:6" aria-hidden="true"></i><span>C2, EF SET</span></li>
+          <li><b><span lang="en">Portuguese</span><span lang="es">Portugués</span></b><i style="--n:3" aria-hidden="true"></i><span>B1, McGraw Hill</span></li>
+            </ul>
+            <p class="langs__scale" aria-hidden="true"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span><span><span lang="en">Native</span><span lang="es">Nativo</span></span></p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Education & Credentials -->
-    <section id="education" class="section reveal">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow" data-en="Academic Foundation" data-es="Formación Académica">Academic Foundation</span>
-            <h2 data-en="Education &amp; Credentials" data-es="Educación y Certificaciones">Education &amp; Credentials</h2>
-          </div>
-        </div>
-
-        <div class="edu-grid">
-          <article class="edu-card">
-            <div class="edu-top">
-              <span class="edu-inst">Universidad Estatal a Distancia (UNED)</span>
-              <span class="edu-year" data-en="Expected 2027" data-es="Esperado 2027">Expected 2027</span>
-            </div>
-            <div class="edu-deg" data-en="Associate Degree (Diplomado) in Computer Science" data-es="Diplomado en Ingeniería Informática">Associate Degree (Diplomado) in Computer Science</div>
-            <p class="edu-note" data-en="Coursework: Databases, Data Structures, Software Engineering, Statistics, Digital Logic." data-es="Cursos clave: Bases de Datos, Estructuras de Datos, Ingeniería de Software, Estadística, Lógica Digital.">Coursework: Databases, Data Structures, Software Engineering, Statistics, Digital Logic.</p>
-          </article>
-
-          <article class="edu-card">
-            <div class="edu-top">
-              <span class="edu-inst">Tecnológico de Costa Rica (TEC)</span>
-              <span class="edu-year">2025 – 2026</span>
-            </div>
-            <div class="edu-deg" data-en="Professional Development Program in Data Science &amp; Machine Learning" data-es="Programa de Ciencia de Datos y Machine Learning">Professional Development Program in Data Science &amp; Machine Learning</div>
-            <p class="edu-note" data-en="Certificates earned: Machine Learning for Data Science (Nov 2025) &amp; Mathematics for Data Science (Sep 2025)." data-es="Certificados obtenidos: Machine Learning para Ciencia de Datos (Nov 2025) y Matemática para Ciencia de Datos (Sep 2025).">Certificates earned: Machine Learning for Data Science (Nov 2025) &amp; Mathematics for Data Science (Sep 2025).</p>
-          </article>
-
-          <article class="edu-card">
-            <div class="edu-top">
-              <span class="edu-inst">Universidad CENFOTEC</span>
-              <span class="edu-year">Jul 2023</span>
-            </div>
-            <div class="edu-deg" data-en="Business Analytics Program" data-es="Programa de Analítica de Negocios (Business Analytics)">Business Analytics Program</div>
-            <p class="edu-note" data-en="Applied statistics, Power BI, SQL querying, and executive reporting." data-es="Estadística aplicada, Power BI, consultas SQL y reportería ejecutiva.">Applied statistics, Power BI, SQL querying, and executive reporting.</p>
-          </article>
-
-          <article class="edu-card">
-            <div class="edu-top">
-              <span class="edu-inst">Google Cloud Computing Foundations</span>
-              <span class="edu-year" data-en="Scholarship · 2026" data-es="Beca · 2026">Scholarship · 2026</span>
-            </div>
-            <div class="edu-deg" data-en="Cloud Infrastructure &amp; Data Engineering Track" data-es="Ruta de Infraestructura Cloud e Ingeniería de Datos">Cloud Infrastructure &amp; Data Engineering Track</div>
-            <p class="edu-note" data-en="Awarded scholarship in 2026; cloud certification currently in progress." data-es="Beca otorgada en 2026; certificación oficial en curso.">Awarded scholarship in 2026; cloud certification currently in progress.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact CTA -->
-    <section id="contact" class="wrap reveal">
-      <div class="contact-band">
-        <div>
-          <span class="eyebrow" data-en="Let's Connect" data-es="Conversemos">Let's Connect</span>
-          <h2 data-en="Bringing AI into real operations?" data-es="¿Llevando la IA a operaciones reales?">Bringing AI into real operations?</h2>
-          <p data-en="I'm based in Costa Rica (UTC-6, aligned with U.S. time zones) and open to remote or hybrid roles in forward-deployed AI consulting, AI agents and workflow automation, and data quality. Happy to walk you through Alza, CardioReport or Job Hunt OS live." data-es="Estoy en Costa Rica (UTC-6, alineado con los husos horarios de EE. UU.) y abierto a roles remotos o híbridos en consultoría de IA aplicada, agentes de IA y automatización de flujos, y calidad de datos. Con gusto te muestro Alza, CardioReport o Job Hunt OS en vivo.">
-            I'm based in Costa Rica (UTC-6, aligned with U.S. time zones) and open to remote or hybrid roles in forward-deployed AI consulting, AI agents and workflow automation, and data quality. Happy to walk you through Alza, CardioReport or Job Hunt OS live.
-          </p>
-        </div>
-
-        <div class="contact-actions">
-          <button class="btn btn-primary" type="button" data-copy-email>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            <span>ricardo@ricardoruiz.tech</span>
-          </button>
-          <a class="btn btn-secondary" href="mailto:ricardo@ricardoruiz.tech" data-en="Send Email" data-es="Enviar Correo">Send Email</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/ruiz-ricardo" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a class="btn btn-ghost" href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-en="Resume PDF ↗" data-es="Ver CV PDF ↗">Resume PDF ↗</a>
+    <section class="contact" id="contact">
+      <div class="wrap" data-reveal>
+        <p class="dash" aria-hidden="true"><i></i><b></b></p>
+        <h2><span lang="en">Let's talk about the work</span><span lang="es">Hablemos del trabajo</span></h2>
+        <p class="contact__text"><span lang="en">I work from Costa Rica (UTC-6), in step with U.S. time zones. I am happy to walk you through Alza, CardioReport or Job Hunt OS live.</span><span lang="es">Trabajo desde Costa Rica (UTC-6), en sintonía con los horarios de Estados Unidos. Con gusto te muestro Alza, CardioReport o Job Hunt OS en vivo.</span></p>
+        <a class="contact__mail" href="mailto:ricardo@ricardoruiz.tech">ricardo@<wbr>ricardoruiz.tech</a>
+        <div class="hero__actions">
+          <button type="button" class="button" data-copy><span lang="en">Copy email</span><span lang="es">Copiar correo</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3"/></svg></button>
+          <a class="button button--line" href="/resume.pdf" target="_blank" rel="noopener"><span lang="en">Resume (PDF)</span><span lang="es">CV en PDF</span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+          <a class="link" href="https://www.linkedin.com/in/ruiz-ricardo" target="_blank" rel="noopener">LinkedIn<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+          <a class="link" href="https://github.com/riru18" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap footer-inner">
-      <div>© <span id="year"></span> Ricardo Ruiz · Heredia, Costa Rica</div>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/ruiz-ricardo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/riru18" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-en="Resume" data-es="CV">Resume</a>
-        <a href="mailto:ricardo@ricardoruiz.tech">Email</a>
-      </div>
+  <footer class="foot">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Ricardo Ruiz, Heredia, Costa Rica</span>
+      <a href="https://ruiztech.cr" target="_blank" rel="noopener"><span lang="en">Consulting: ruiztech.cr</span><span lang="es">Consultoría: ruiztech.cr</span></a>
     </div>
   </footer>
 
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="/app.js" defer></script>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
 </body>
 </html>

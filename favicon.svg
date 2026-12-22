@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#070a0f"/>
-  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
-  <text x="32" y="41" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="800" letter-spacing="-1" fill="#f1f5f9">RR</text>
-  <circle cx="50" cy="15" r="4" fill="#10b981"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-38 -74 240 240"><rect x="-38" y="-74" width="240" height="240" fill="#111113"/><g fill="#FA6216"><path d="M0 .2h51.500a30.800 30.800 0 0 1 0 61.600h-35V92H0V46h51.500a15 15 0 0 0 0-30H0Z"/><path d="M40 57.800h19.800L84.200 92h-20Z"/></g><path fill="#E4E4E6" d="M75.100.2A38.800 38.800 0 0 1 87.280 16H115v76h17.500V16h31V.2Z"/></svg>
