@@ -235,10 +235,16 @@
     seen.forEach(function (s) {
       if (!s.isIntersecting) return;
       s.target.classList.add('in'); eye.unobserve(s.target);
-      if (s.target === plot) setTimeout(function () { plot.classList.add('is-done'); }, 3400);
     });
   }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
-  all('[data-reveal]').concat(plot).forEach(function (el) { eye.observe(el); });
+  all('[data-reveal]').forEach(function (el) { eye.observe(el); });
+  /* The drawing starts when the main line is on screen, not when its corner shows up. */
+  var pen = new IntersectionObserver(function (seen) {
+    if (!seen[0].isIntersecting) return;
+    pen.disconnect(); plot.classList.add('in');
+    setTimeout(function () { plot.classList.add('is-done'); }, 3400);
+  }, { threshold: 0.55 });
+  pen.observe(plot);
 
   /* ---------- The light on the metal follows the pointer ---------- */
   if (matchMedia('(hover: hover)').matches && !still) {
